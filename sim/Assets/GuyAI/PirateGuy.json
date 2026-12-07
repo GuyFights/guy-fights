@@ -1,0 +1,9 @@
+{
+ "guy": "Pirate Guy",
+ "profile": {
+  "role": "melee",
+  "style": "brawl",
+  "reach": 0.6,
+  "threat": "contact"
+ }
+}

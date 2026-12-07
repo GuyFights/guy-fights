@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://b8jd8lippsx4e"
+
+[deps]
+
+files=["res://tests/reference/data/outcomes.ticks.translation", "res://tests/reference/data/outcomes.finished.translation", "res://tests/reference/data/outcomes.winner.translation", "res://tests/reference/data/outcomes.hp0.translation", "res://tests/reference/data/outcomes.hp1.translation", "res://tests/reference/data/outcomes.hp2.translation", "res://tests/reference/data/outcomes.hp3.translation"]
+
+source_file="res://tests/reference/data/outcomes.csv"
+dest_files=["res://tests/reference/data/outcomes.ticks.translation", "res://tests/reference/data/outcomes.finished.translation", "res://tests/reference/data/outcomes.winner.translation", "res://tests/reference/data/outcomes.hp0.translation", "res://tests/reference/data/outcomes.hp1.translation", "res://tests/reference/data/outcomes.hp2.translation", "res://tests/reference/data/outcomes.hp3.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

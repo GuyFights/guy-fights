@@ -1,0 +1,16 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 2,
+ "name": "Test Throw Guy",
+ "enum": "Throw",
+ "folder": "TestThrowGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ],
+  "Projectiles": [
+   "ball.png"
+  ]
+ },
+ "audio": []
+}

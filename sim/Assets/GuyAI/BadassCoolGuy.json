@@ -1,0 +1,10 @@
+{
+ "guy": "Badass Cool Guy",
+ "profile": {
+  "role": "shooter",
+  "style": "kite",
+  "range": 4.0,
+  "threat": "line",
+  "returns": true
+ }
+}

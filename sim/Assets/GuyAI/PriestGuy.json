@@ -1,0 +1,23 @@
+{
+ "guy": "Priest Guy",
+ "profile": {
+  "role": "caster",
+  "style": "zone",
+  "range": 4.5,
+  "threat": "area",
+  "fireWhen": [
+   "ready",
+   "steady",
+   "clear"
+  ],
+  "leadFrom": [
+   "windup"
+  ],
+  "requires": [
+   "windup",
+   "interval",
+   "damage",
+   "strikeRadius"
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "guy": "Blind Guy",
+ "profile": {
+  "role": "melee",
+  "style": "brawl",
+  "reach": 0.5,
+  "threat": "contact"
+ }
+}

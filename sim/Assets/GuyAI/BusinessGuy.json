@@ -1,0 +1,9 @@
+{
+ "guy": "Business Guy",
+ "profile": {
+  "role": "shooter",
+  "style": "kite",
+  "range": 4.5,
+  "threat": "line"
+ }
+}

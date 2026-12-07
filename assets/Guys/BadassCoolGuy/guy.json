@@ -1,0 +1,23 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 9,
+ "name": "Badass Cool Guy",
+ "enum": "BadassCool",
+ "folder": "BadassCoolGuy",
+ "files": {
+  "Sprites": [
+   "frame-01.png",
+   "frame-02.png"
+  ],
+  "Projectiles": [
+   "sunglasses.png"
+  ],
+  "Effects": [
+   "cool-catch.png"
+  ]
+ },
+ "audio": [
+  "catch-explosion.wav",
+  "guitar.wav"
+ ]
+}

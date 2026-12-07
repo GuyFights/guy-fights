@@ -1,0 +1,11 @@
+# Build output and Godot's cache
+/build/
+/bin/
+/.godot/
+*.tmp
+# Local settings and pictures that are not part of the repository
+/local/
+/assets_local/
+# export_presets.cfg is committed: it holds no keys or passwords
+/export_presets.cfg.local
+__pycache__/

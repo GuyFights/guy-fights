@@ -1,0 +1,14 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 48,
+ "name": "Weather Guy",
+ "enum": "Weather",
+ "folder": "WeatherGuy",
+ "files": {
+  "Sprites": [
+   "idle.png",
+   "umbrella-pose.png"
+  ]
+ },
+ "audio": []
+}

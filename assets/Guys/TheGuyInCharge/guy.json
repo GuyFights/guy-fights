@@ -1,0 +1,20 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 45,
+ "name": "The Guy in Charge",
+ "enum": "GuyInCharge",
+ "folder": "TheGuyInCharge",
+ "files": {
+  "Sprites": [
+   "idle.png",
+   "launcher.png"
+  ],
+  "Projectiles": [
+   "rocket.png"
+  ],
+  "Equipment": [
+   "cane.png"
+  ]
+ },
+ "audio": []
+}

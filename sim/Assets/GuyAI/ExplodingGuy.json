@@ -1,0 +1,27 @@
+{
+ "guy": "Exploding Guy",
+ "profile": {
+  "role": "melee",
+  "style": "brawl",
+  "reach": 0.4,
+  "threat": "area",
+  "moves": [
+   {
+    "when": [
+     "armed"
+    ],
+    "do": "flee"
+   },
+   {
+    "when": [
+     "unarmed"
+    ],
+    "do": "approach"
+   }
+  ],
+  "requires": [
+   "fuseSeconds",
+   "blastDamage"
+  ]
+ }
+}

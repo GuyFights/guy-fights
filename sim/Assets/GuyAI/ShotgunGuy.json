@@ -1,0 +1,9 @@
+{
+ "guy": "Shotgun Guy",
+ "profile": {
+  "role": "shooter",
+  "style": "kite",
+  "range": 3.5,
+  "threat": "line"
+ }
+}

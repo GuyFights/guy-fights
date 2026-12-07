@@ -1,0 +1,8 @@
+{
+ "format": "guy-fights.challenge",
+ "formatVersion": 1,
+ "id": "abusive-relationship",
+ "name": "Abusive Relationship",
+ "order": 0,
+ "file": "challenge.json"
+}

@@ -1,0 +1,122 @@
+{
+ "format": "guy-fights.challenge-data",
+ "formatVersion": 1,
+ "id": "the-blacksmiths-challenge",
+ "name": "The Blacksmith\u2019s Challenge",
+ "difficulty": "Hard",
+ "rating": 3,
+ "quickWin": 22,
+ "left": "Knight Guy",
+ "right": "Blacksmith Guy",
+ "rule": "stress",
+ "modifier": "Armor Stress Test",
+ "summary": "A tough opponent whose strikes keep growing stronger.",
+ "limit": 0,
+ "tuning": {
+  "foeHp": 3500,
+  "stress": {
+   "interval": 9,
+   "step": 0.25,
+   "max": 3.25
+  },
+  "foePower": 1.65
+ },
+ "tiers": {
+  "easy": {
+   "foePower": 1.35,
+   "foeHp": 2750,
+   "stress": {
+    "interval": 10,
+    "max": 3.0
+   }
+  },
+  "normal": {},
+  "hard": {
+   "foePower": 1.95,
+   "foeHp": 4100,
+   "stress": {
+    "interval": 8,
+    "max": 3.5
+   }
+  },
+  "expert": {
+   "foePower": 2.5,
+   "foeHp": 6000,
+   "stress": {
+    "interval": 5,
+    "max": 5.0
+   }
+  }
+ },
+ "description": "I visited Blacksmith Guy to repair my armor. He insists that the best way to test the equipment is through combat.",
+ "objectives": [
+  "Defeat Blacksmith Guy as Knight Guy."
+ ],
+ "changes": [
+  "Knight Guy starts with both shield and helmet.",
+  "Blacksmith Guy has 3500 HP and deals 165% damage.",
+  "Blacksmith Guy\u2019s strike damage increases by 25% every 9 seconds, up to 325%."
+ ],
+ "area": {
+  "format": "guy-fights.area-layout",
+  "formatVersion": 1,
+  "name": "The Forge",
+  "width": 16,
+  "height": 18,
+  "windDegrees": 0,
+  "tiles": [
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   ".......##.......",
+   ".......##.......",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................"
+  ],
+  "zones": [
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................"
+  ],
+  "spawns": [
+   {
+    "x": 2,
+    "y": 8,
+    "team": 0,
+    "slot": 0
+   },
+   {
+    "x": 13,
+    "y": 8,
+    "team": 1,
+    "slot": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 40,
+ "name": "Pirate Guy",
+ "enum": "Pirate",
+ "folder": "PirateGuy",
+ "files": {
+  "Sprites": [
+   "idle.png",
+   "victory.png"
+  ],
+  "Projectiles": [
+   "pellet.png"
+  ],
+  "Equipment": [
+   "cutlass.png",
+   "pistol.png"
+  ]
+ },
+ "audio": [
+  "shot.wav"
+ ]
+}

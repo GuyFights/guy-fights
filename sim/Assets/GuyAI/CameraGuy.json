@@ -1,0 +1,10 @@
+{
+ "guy": "Camera Guy",
+ "profile": {
+  "role": "shooter",
+  "style": "zone",
+  "range": 5.0,
+  "threat": "area",
+  "align": true
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 21,
+ "name": "Traffic Conductor Guy",
+ "enum": "TrafficConductor",
+ "folder": "TrafficConductorGuy",
+ "files": {
+  "Sprites": [
+   "idle.png",
+   "wave.png"
+  ],
+  "Projectiles": [
+   "car-red.png",
+   "car-white.png",
+   "car-yellow.png"
+  ]
+ },
+ "audio": [
+  "car-pass.wav",
+  "whistle.wav"
+ ]
+}

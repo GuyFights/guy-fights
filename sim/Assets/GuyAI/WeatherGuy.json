@@ -1,0 +1,9 @@
+{
+ "guy": "Weather Guy",
+ "profile": {
+  "role": "caster",
+  "style": "zone",
+  "range": 5.0,
+  "threat": "area"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "guy": "Boxing Guy",
+ "profile": {
+  "role": "melee",
+  "style": "brawl",
+  "reach": 0.35,
+  "threat": "contact"
+ }
+}

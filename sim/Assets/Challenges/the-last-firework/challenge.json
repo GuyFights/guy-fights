@@ -1,0 +1,102 @@
+{
+ "format": "guy-fights.challenge-data",
+ "formatVersion": 1,
+ "id": "the-last-firework",
+ "name": "The Last Firework",
+ "difficulty": "Hard",
+ "rating": 4,
+ "quickWin": 4,
+ "left": "Fireworks Guy",
+ "right": "Guy with No Name",
+ "rule": "countdown",
+ "modifier": "Final Countdown",
+ "summary": "The show ends on the clock: win before time runs out.",
+ "limit": 30,
+ "tuning": {
+  "foeHp": 2250,
+  "foePower": 2.1,
+  "foeAi": 2
+ },
+ "tiers": {
+  "easy": {
+   "foePower": 1.95,
+   "foeHp": 2050,
+   "foeAi": 1
+  },
+  "normal": {},
+  "hard": {
+   "foePower": 2.25,
+   "foeHp": 2450,
+   "foeAi": 3
+  },
+  "expert": {
+   "foePower": 2.5,
+   "foeHp": 3000,
+   "foeAi": 4
+  }
+ },
+ "description": "I refuse to cancel my final fireworks display, even after Guy with No Name demanded that the noise stop.",
+ "objectives": [
+  "Defeat Guy with No Name before time runs out."
+ ],
+ "changes": [
+  "The match timer is set to 30 seconds. The Challenge fails when it runs out without a victory.",
+  "Guy with No Name has 2250 HP and deals 210% damage."
+ ],
+ "area": {
+  "format": "guy-fights.area-layout",
+  "formatVersion": 1,
+  "name": "The Rooftop",
+  "width": 16,
+  "height": 15,
+  "windDegrees": 0,
+  "tiles": [
+   ".....#..........",
+   ".....#..........",
+   ".....#..........",
+   ".....#..........",
+   ".....#..........",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "..........#.....",
+   "..........#.....",
+   "..........#.....",
+   "..........#.....",
+   "..........#....."
+  ],
+  "zones": [
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................",
+   "................"
+  ],
+  "spawns": [
+   {
+    "x": 2,
+    "y": 3,
+    "team": 0,
+    "slot": 0
+   },
+   {
+    "x": 13,
+    "y": 11,
+    "team": 1,
+    "slot": 0
+   }
+  ]
+ }
+}

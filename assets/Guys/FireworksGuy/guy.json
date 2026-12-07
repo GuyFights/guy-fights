@@ -1,0 +1,19 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 36,
+ "name": "Fireworks Guy",
+ "enum": "Fireworks",
+ "folder": "FireworksGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ],
+  "Projectiles": [
+   "rocket.png"
+  ]
+ },
+ "audio": [
+  "burst.wav",
+  "launch.wav"
+ ]
+}

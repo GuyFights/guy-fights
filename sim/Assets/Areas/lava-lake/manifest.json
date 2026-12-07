@@ -1,0 +1,9 @@
+{
+ "format": "guy-fights.area",
+ "formatVersion": 1,
+ "id": "lava-lake",
+ "name": "Lava Lake",
+ "classic": false,
+ "order": 7,
+ "file": "area.json"
+}

@@ -1,0 +1,16 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 23,
+ "name": "Football Guy",
+ "enum": "Football",
+ "folder": "FootballGuy",
+ "files": {
+  "Sprites": [
+   "attack.png",
+   "idle.png"
+  ]
+ },
+ "audio": [
+  "throw.wav"
+ ]
+}

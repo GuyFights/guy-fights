@@ -1,0 +1,15 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 22,
+ "name": "Ghost Guy",
+ "enum": "Ghost",
+ "folder": "GhostGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ]
+ },
+ "audio": [
+  "haunt.wav"
+ ]
+}

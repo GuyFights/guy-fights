@@ -1,0 +1,19 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 16,
+ "name": "Dealer Guy",
+ "enum": "Dealer",
+ "folder": "DealerGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ],
+  "Projectiles": [
+   "card.png",
+   "cards-atlas.png"
+  ]
+ },
+ "audio": [
+  "deal.wav"
+ ]
+}

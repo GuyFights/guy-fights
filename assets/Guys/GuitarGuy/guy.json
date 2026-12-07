@@ -1,0 +1,35 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 37,
+ "name": "Guitar Guy",
+ "enum": "Guitar",
+ "folder": "GuitarGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ],
+  "Projectiles": [
+   "note-blue.png",
+   "note-green.png",
+   "note-orange.png",
+   "note-red.png",
+   "note-yellow.png"
+  ],
+  "Effects": [
+   "hit-flame.png",
+   "receptor-blue.png",
+   "receptor-green.png",
+   "receptor-orange.png",
+   "receptor-red.png",
+   "receptor-yellow.png"
+  ]
+ },
+ "audio": [
+  "note-blue.wav",
+  "note-green.wav",
+  "note-orange.wav",
+  "note-red.wav",
+  "note-yellow.wav",
+  "song.ogg"
+ ]
+}

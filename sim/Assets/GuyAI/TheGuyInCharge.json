@@ -1,0 +1,9 @@
+{
+ "guy": "The Guy in Charge",
+ "profile": {
+  "role": "shooter",
+  "style": "zone",
+  "range": 4.5,
+  "threat": "line"
+ }
+}

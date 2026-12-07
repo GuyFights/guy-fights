@@ -1,0 +1,8 @@
+{
+ "format": "guy-fights.challenge",
+ "formatVersion": 1,
+ "id": "family-traditions",
+ "name": "Family Traditions",
+ "order": 1,
+ "file": "challenge.json"
+}

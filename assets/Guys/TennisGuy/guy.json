@@ -1,0 +1,18 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 12,
+ "name": "Tennis Guy",
+ "enum": "Tennis",
+ "folder": "TennisGuy",
+ "files": {
+  "Sprites": [
+   "frame-01.png",
+   "frame-02.png",
+   "frame-03.png",
+   "frame-04.png"
+  ]
+ },
+ "audio": [
+  "hit.wav"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 46,
+ "name": "Dr. Guy",
+ "enum": "DrGuy",
+ "folder": "DrGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ],
+  "Projectiles": [
+   "syringe-empty.png",
+   "syringe.png"
+  ]
+ },
+ "audio": []
+}

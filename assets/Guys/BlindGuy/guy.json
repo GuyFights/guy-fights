@@ -1,0 +1,19 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 25,
+ "name": "Blind Guy",
+ "enum": "Blind",
+ "folder": "BlindGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ],
+  "Equipment": [
+   "cane.png"
+  ],
+  "Effects": [
+   "alert.png"
+  ]
+ },
+ "audio": []
+}

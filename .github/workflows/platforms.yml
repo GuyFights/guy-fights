@@ -1,0 +1,300 @@
+# Builds Guy Fights for Linux, macOS and iOS on GitHub's machines, runs every test on Linux and macOS, and uploads the
+# finished downloads (portable versions and installers) as artifacts. Windows, Web and Android are built on Windows
+# (see Docs/BUILDING.md); the Windows installer job wraps the Windows zip of a release into a setup program.
+# Runs only when started by hand: Actions tab > Platform builds > Run workflow.
+name: Platform builds
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: 'Release (may be a draft) whose Windows zip the Windows installer is made from; empty to skip'
+        required: false
+        default: 'v1.0.0'
+
+permissions:
+  contents: read
+
+env:
+  GODOT_VERSION: 4.7.2-stable
+  GODOT_TEMPLATES_DIR_NAME: 4.7.2.stable
+  GODOT_CPP_TAG: 10.0.0-stable
+  GODOT_CPP_COMMIT: 507ed9d840c01a3c5b2a39af8bb4000bfac30bf5
+  # SHA-512 of the official Godot downloads (from the release's SHA512-SUMS.txt)
+  SHA_TEMPLATES: ca4d71c4d7b81dfc15d1a98baa07534aa95b03fdda78a0075b06672e1648d2e5f40980c9adc28d23e1b92e732ee7bf3461997aa804af74ec2fcd7a93ccb84079
+  SHA_LINUX: 9aa00f7a605200940bce3027a567b782f49bd8e940dd06ae9e987bd65aee1b1467edd56ed84fcdcbdd44354bf613bdbb4e5d2913e925850368e150c59ed54c65
+  SHA_MACOS: 38aa16e5bba2083941fc5b3e54be0089bd4cc35e32415f5b9fd9a8a6a7b9818255d44532ea8ef94b5aef56c4b407c2d634fa4f657e4ebe681ebbf59b7bac69ca
+  RELEASE: GuyFights-1.0.0
+
+jobs:
+  linux:
+    runs-on: ubuntu-22.04   # an older glibc, so the game runs on more Linux versions
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: sudo apt-get update && sudo apt-get install -y ninja-build
+      - name: godot-cpp
+        run: |
+          git clone --branch "$GODOT_CPP_TAG" --depth 1 https://github.com/godotengine/godot-cpp.git ../godot-cpp
+          test "$(git -C ../godot-cpp rev-parse HEAD)" = "$GODOT_CPP_COMMIT"
+      - name: Build the extension and the C++ tests
+        run: |
+          # -g: names in a backtrace if a test crashes; the symbols are stripped before packaging
+          cmake -S extension -B build/linux -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_FLAGS=-g -DGODOT_CPP="$PWD/../godot-cpp" -DGODOTCPP_TARGET=template_release -DGF_SIM_TESTS=ON
+          cmake --build build/linux --parallel
+      - name: C++ tests
+        run: ctest --test-dir build/linux --output-on-failure -j 4
+      - name: Godot
+        run: |
+          base="https://github.com/godotengine/godot/releases/download/$GODOT_VERSION"
+          curl -fsSLo godot.zip "$base/Godot_v${GODOT_VERSION}_linux.x86_64.zip"
+          curl -fsSLo templates.tpz "$base/Godot_v${GODOT_VERSION}_export_templates.tpz"
+          echo "$SHA_LINUX  godot.zip" | sha512sum -c -
+          echo "$SHA_TEMPLATES  templates.tpz" | sha512sum -c -
+          mkdir -p ../godot && unzip -q godot.zip -d ../godot && mv ../godot/Godot_v* ../godot/godot
+          dir="$HOME/.local/share/godot/export_templates/$GODOT_TEMPLATES_DIR_NAME"
+          mkdir -p "$dir" && unzip -q templates.tpz -d ../tpl && mv ../tpl/templates/* "$dir/"
+          rm godot.zip templates.tpz
+      - name: Godot tests
+        run: |
+          ../godot/godot --headless --path . --import > /dev/null 2>&1 || true
+          ../godot/godot --headless --path . --script res://tests/run_tests.gd -- --only=data,player,replays,mods   # the balance-tool harness runs on Windows only
+          if ! ../godot/godot --headless --path . --script res://tests/menu_tests.gd; then
+            echo "::group::Backtrace of the menu tests"
+            sudo apt-get install -y gdb > /dev/null
+            gdb -batch -ex run -ex "thread apply all bt 25" --args ../godot/godot --headless --path . --script res://tests/menu_tests.gd 2>&1 | tail -150
+            echo "::endgroup::"
+            exit 1
+          fi
+      - name: Export and package
+        run: |
+          strip --strip-debug bin/libguyfights.linux.x86_64.so
+          mkdir -p build/export/linux
+          ../godot/godot --headless --path . --export-release "Linux" build/export/linux/GuyFights.x86_64
+          top="Guy Fights 1.0.0"
+          mkdir -p "out/$top"
+          cp build/export/linux/* "out/$top/"
+          chmod +x "out/$top/GuyFights.x86_64"
+          cp tools/release/README-Linux.txt "out/$top/README.txt"
+          cp LICENSE "out/$top/LICENSE.txt"
+          cp CHANGELOG.md Docs/ASSETS_AND_CREDITS.md Docs/THIRD_PARTY_LICENSES.md Docs/GODOT_LICENSES.txt "out/$top/"
+          tar -C out -czf "$RELEASE-Linux-x86_64.tar.gz" "$top"
+      - name: Installer (.deb)
+        run: |
+          root=deb/guy-fights
+          mkdir -p "$root/DEBIAN" "$root/opt/guy-fights" "$root/usr/bin" "$root/usr/share/applications" "$root/usr/share/icons/hicolor/256x256/apps"
+          cp -r "out/Guy Fights 1.0.0/." "$root/opt/guy-fights/"
+          cat > "$root/usr/bin/guy-fights" <<'EOF'
+          #!/bin/sh
+          exec /opt/guy-fights/GuyFights.x86_64 "$@"
+          EOF
+          sed -i 's/^          //' "$root/usr/bin/guy-fights"
+          chmod 755 "$root/usr/bin/guy-fights" "$root/opt/guy-fights/GuyFights.x86_64"
+          python3 -c "from PIL import Image" 2>/dev/null || pip3 install --quiet pillow
+          python3 -c "from PIL import Image; Image.open('icon.png').convert('RGBA').resize((256, 256)).save('$root/usr/share/icons/hicolor/256x256/apps/guy-fights.png')"
+          cat > "$root/usr/share/applications/guy-fights.desktop" <<'EOF'
+          [Desktop Entry]
+          Type=Application
+          Name=Guy Fights
+          Comment=Set up fights between Guys
+          Exec=guy-fights
+          Icon=guy-fights
+          Categories=Game;
+          Terminal=false
+          EOF
+          sed -i 's/^          //' "$root/usr/share/applications/guy-fights.desktop"
+          size=$(du -sk "$root/opt" "$root/usr" | awk '{s+=$1} END {print s}')
+          cat > "$root/DEBIAN/control" <<EOF
+          Package: guy-fights
+          Version: 1.0.0
+          Architecture: amd64
+          Maintainer: Guy Fights contributors <noreply@github.com>
+          Installed-Size: $size
+          Section: games
+          Priority: optional
+          Homepage: https://github.com/GuyFights/guy-fights
+          Description: fan game inspired by spenntf2's TikTok series
+           Set up fights between Guys, or play them yourself. Works offline.
+          EOF
+          sed -i 's/^          //' "$root/DEBIAN/control"
+          dpkg-deb --root-owner-group --build "$root" "$RELEASE-Linux-x86_64.deb"
+          dpkg-deb --info "$RELEASE-Linux-x86_64.deb"
+          sudo apt-get install -y "./$RELEASE-Linux-x86_64.deb"
+          test -x /opt/guy-fights/GuyFights.x86_64 && test -f /opt/guy-fights/GuyFights.pck
+          sudo apt-get remove -y guy-fights
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux
+          path: |
+            ${{ env.RELEASE }}-Linux-x86_64.tar.gz
+            ${{ env.RELEASE }}-Linux-x86_64.deb
+
+  macos:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: godot-cpp
+        run: |
+          git clone --branch "$GODOT_CPP_TAG" --depth 1 https://github.com/godotengine/godot-cpp.git ../godot-cpp
+          test "$(git -C ../godot-cpp rev-parse HEAD)" = "$GODOT_CPP_COMMIT"
+      - name: Build the extension (Intel and Apple silicon) and the C++ tests
+        run: |
+          cmake -S extension -B build/macos -G Ninja -DCMAKE_BUILD_TYPE=Release -DGODOT_CPP="$PWD/../godot-cpp" -DGODOTCPP_TARGET=template_release \
+            -DCMAKE_OSX_ARCHITECTURES="arm64;x86_64" -DCMAKE_OSX_DEPLOYMENT_TARGET=11.0 -DGF_SIM_TESTS=ON
+          cmake --build build/macos --parallel
+          lipo -info bin/libguyfights.macos.dylib
+      - name: C++ tests
+        id: cpp
+        continue-on-error: true   # reported at the end, so the fight replays below still run and show whether fights differ
+        run: ctest --test-dir build/macos --output-on-failure -j 4
+      - name: Godot
+        run: |
+          base="https://github.com/godotengine/godot/releases/download/$GODOT_VERSION"
+          curl -fsSLo godot.zip "$base/Godot_v${GODOT_VERSION}_macos.universal.zip"
+          curl -fsSLo templates.tpz "$base/Godot_v${GODOT_VERSION}_export_templates.tpz"
+          echo "$SHA_MACOS  godot.zip" | shasum -a 512 -c -
+          echo "$SHA_TEMPLATES  templates.tpz" | shasum -a 512 -c -
+          mkdir -p ../godot && ditto -x -k godot.zip ../godot
+          dir="$HOME/Library/Application Support/Godot/export_templates/$GODOT_TEMPLATES_DIR_NAME"
+          mkdir -p "$dir" && unzip -q templates.tpz -d ../tpl && mv ../tpl/templates/* "$dir/"
+          rm godot.zip templates.tpz
+          echo "GODOT=$PWD/../godot/Godot.app/Contents/MacOS/Godot" >> "$GITHUB_ENV"
+      - name: Godot tests
+        run: |
+          "$GODOT" --headless --path . --import > /dev/null 2>&1 || true
+          "$GODOT" --headless --path . --script res://tests/run_tests.gd -- --only=data,player,replays,mods   # the balance-tool harness runs on Windows only
+          if ! "$GODOT" --headless --path . --script res://tests/menu_tests.gd; then
+            echo "::group::Backtrace of the menu tests"
+            lldb --batch -o run -o "thread backtrace all" -- "$GODOT" --headless --path . --script res://tests/menu_tests.gd 2>&1 | tail -150
+            echo "::endgroup::"
+            exit 1
+          fi
+      - name: Export, sign (ad hoc) and package
+        run: |
+          mkdir -p build/export/macos
+          "$GODOT" --headless --path . --export-release "macOS" build/export/macos/GuyFights.zip
+          top="Guy Fights 1.0.0"
+          mkdir -p "out/$top"
+          ditto -x -k build/export/macos/GuyFights.zip "out/$top"
+          app=$(ls -d "out/$top"/*.app)
+          codesign --force --deep --sign - "$app"
+          codesign --verify --deep --strict "$app"
+          cp tools/release/README-macOS.txt "out/$top/README.txt"
+          cp LICENSE "out/$top/LICENSE.txt"
+          cp CHANGELOG.md Docs/ASSETS_AND_CREDITS.md Docs/THIRD_PARTY_LICENSES.md Docs/GODOT_LICENSES.txt "out/$top/"
+          (cd out && ditto -c -k --keepParent "$top" "../$RELEASE-macOS.zip")
+      - name: Installer (.dmg)
+        run: |
+          mkdir -p dmg
+          cp -R "out/Guy Fights 1.0.0/"*.app dmg/
+          cp "out/Guy Fights 1.0.0/README.txt" "out/Guy Fights 1.0.0/LICENSE.txt" dmg/
+          ln -s /Applications dmg/Applications
+          hdiutil create -volname "Guy Fights 1.0.0" -srcfolder dmg -ov -format UDZO "$RELEASE-macOS.dmg"
+          hdiutil verify "$RELEASE-macOS.dmg"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos
+          path: |
+            ${{ env.RELEASE }}-macOS.zip
+            ${{ env.RELEASE }}-macOS.dmg
+      - name: C++ test result
+        if: steps.cpp.outcome != 'success'
+        run: |
+          echo "The C++ tests failed (see the C++ tests step)."
+          exit 1
+
+  ios:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: godot-cpp
+        run: |
+          git clone --branch "$GODOT_CPP_TAG" --depth 1 https://github.com/godotengine/godot-cpp.git ../godot-cpp
+          test "$(git -C ../godot-cpp rev-parse HEAD)" = "$GODOT_CPP_COMMIT"
+      - name: Xcode 26 (Godot 4.7's iOS template needs the iOS 26 SDK)
+        run: |
+          xcode=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          test -n "$xcode" || { ls -d /Applications/Xcode*.app; echo "No Xcode 26 on this runner"; exit 1; }
+          sudo xcode-select -s "$xcode"
+          xcodebuild -version
+      - name: Build the extension for this Mac (so the editor that exports can load the game's classes)
+        run: |
+          cmake -S extension -B build/macos -G Ninja -DCMAKE_BUILD_TYPE=Release -DGODOT_CPP="$PWD/../godot-cpp" -DGODOTCPP_TARGET=template_release \
+            -DCMAKE_OSX_ARCHITECTURES="$(uname -m)" -DCMAKE_OSX_DEPLOYMENT_TARGET=11.0
+          cmake --build build/macos --target guyfights --parallel
+      - name: Build the extension for iPhone and iPad
+        run: |
+          cmake -S extension -B build/ios -G Ninja -DCMAKE_BUILD_TYPE=Release -DGODOT_CPP="$PWD/../godot-cpp" -DGODOTCPP_TARGET=template_release \
+            -DCMAKE_SYSTEM_NAME=iOS -DCMAKE_OSX_ARCHITECTURES=arm64 -DCMAKE_OSX_DEPLOYMENT_TARGET=14.0 \
+            -DCMAKE_OSX_SYSROOT="$(xcrun --sdk iphoneos --show-sdk-path)"
+          cmake --build build/ios --target guyfights --parallel
+          lipo -info bin/libguyfights.ios.dylib
+      - name: Godot
+        run: |
+          base="https://github.com/godotengine/godot/releases/download/$GODOT_VERSION"
+          curl -fsSLo godot.zip "$base/Godot_v${GODOT_VERSION}_macos.universal.zip"
+          curl -fsSLo templates.tpz "$base/Godot_v${GODOT_VERSION}_export_templates.tpz"
+          echo "$SHA_MACOS  godot.zip" | shasum -a 512 -c -
+          echo "$SHA_TEMPLATES  templates.tpz" | shasum -a 512 -c -
+          mkdir -p ../godot && ditto -x -k godot.zip ../godot
+          dir="$HOME/Library/Application Support/Godot/export_templates/$GODOT_TEMPLATES_DIR_NAME"
+          mkdir -p "$dir" && unzip -q templates.tpz -d ../tpl && mv ../tpl/templates/* "$dir/"
+          rm godot.zip templates.tpz
+          echo "GODOT=$PWD/../godot/Godot.app/Contents/MacOS/Godot" >> "$GITHUB_ENV"
+      - name: Export the Xcode project
+        run: |
+          "$GODOT" --headless --path . --import > /dev/null 2>&1 || true
+          mkdir -p build/export/ios
+          "$GODOT" --headless --path . --export-release "iOS" build/export/ios/GuyFights.ipa
+          ls build/export/ios
+      - name: Build an unsigned .ipa
+        run: |
+          cd build/export/ios
+          project=$(ls -d *.xcodeproj | head -1)
+          scheme=$(xcodebuild -list -json -project "$project" | python3 -c 'import json,sys; print(json.load(sys.stdin)["project"]["schemes"][0])')
+          xcodebuild -project "$project" -scheme "$scheme" -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' \
+            -archivePath "$PWD/GuyFights.xcarchive" archive CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" DEVELOPMENT_TEAM=""
+          mkdir -p Payload
+          cp -R GuyFights.xcarchive/Products/Applications/*.app Payload/
+          zip -qry "$GITHUB_WORKSPACE/$RELEASE-iOS-unsigned.ipa" Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ios
+          path: ${{ env.RELEASE }}-iOS-unsigned.ipa
+
+  windows-installer:
+    if: ${{ inputs.release_tag != '' }}
+    runs-on: windows-latest
+    permissions:
+      contents: write   # reads the (draft) release's Windows zip
+    steps:
+      - uses: actions/checkout@v4
+      - name: Windows zip from the release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "${{ inputs.release_tag }}" --repo "${{ github.repository }}" --pattern "$env:RELEASE-Windows-x64.zip" --dir dl
+          Expand-Archive "dl/$env:RELEASE-Windows-x64.zip" -DestinationPath unzipped
+          if (-not (Test-Path "unzipped/Guy Fights 1.0.0/GuyFights.exe")) { throw 'GuyFights.exe missing from the zip' }
+      - name: Build the installer (Inno Setup)
+        shell: pwsh
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) { choco install innosetup --no-progress -y; $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" }
+          & $iscc "/DSource=$PWD\unzipped\Guy Fights 1.0.0" "/DOutput=$PWD" tools\release\GuyFights.iss
+          if ($LASTEXITCODE -ne 0) { throw 'ISCC failed' }
+      - name: Test install and uninstall
+        shell: pwsh
+        run: |
+          $setup = "$PWD\$env:RELEASE-Windows-x64-Setup.exe"
+          Start-Process $setup -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART' -Wait
+          $dir = "$env:LOCALAPPDATA\Programs\Guy Fights"
+          if (-not (Test-Path "$dir\GuyFights.exe")) { throw "not installed in $dir" }
+          Start-Process "$dir\unins000.exe" -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART' -Wait
+          Start-Sleep 3
+          if (Test-Path "$dir\GuyFights.exe") { throw 'uninstall left the game behind' }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-installer
+          path: ${{ env.RELEASE }}-Windows-x64-Setup.exe

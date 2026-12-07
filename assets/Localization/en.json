@@ -1,0 +1,8 @@
+{
+  "format": "guy-fights.language",
+  "formatVersion": 1,
+  "language": "en",
+  "name": "English",
+  "note": "English text is the key everywhere in the game, so this language has no strings to translate.",
+  "strings": {}
+}

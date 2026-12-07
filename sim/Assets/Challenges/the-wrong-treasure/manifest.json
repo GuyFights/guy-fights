@@ -1,0 +1,8 @@
+{
+ "format": "guy-fights.challenge",
+ "formatVersion": 1,
+ "id": "the-wrong-treasure",
+ "name": "The Wrong Treasure",
+ "order": 5,
+ "file": "challenge.json"
+}

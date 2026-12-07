@@ -1,0 +1,18 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 39,
+ "name": "Suspicious Cactus",
+ "enum": "SuspiciousCactus",
+ "folder": "SuspiciousCactus",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ],
+  "Projectiles": [
+   "spike.png"
+  ]
+ },
+ "audio": [
+  "spike.wav"
+ ]
+}

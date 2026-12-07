@@ -1,0 +1,9 @@
+{
+ "guy": "Blacksmith Guy",
+ "profile": {
+  "role": "melee",
+  "style": "brawl",
+  "reach": 0.55,
+  "threat": "contact"
+ }
+}

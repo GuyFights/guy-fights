@@ -1,0 +1,13 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 3,
+ "name": "Test Healing Guy",
+ "enum": "Healing",
+ "folder": "TestHealingGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ]
+ },
+ "audio": []
+}

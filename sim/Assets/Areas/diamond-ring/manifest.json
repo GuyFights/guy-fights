@@ -1,0 +1,9 @@
+{
+ "format": "guy-fights.area",
+ "formatVersion": 1,
+ "id": "diamond-ring",
+ "name": "Diamond Ring",
+ "classic": false,
+ "order": 5,
+ "file": "area.json"
+}

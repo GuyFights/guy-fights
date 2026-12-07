@@ -1,0 +1,23 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 31,
+ "name": "Blacksmith Guy",
+ "enum": "Blacksmith",
+ "folder": "BlacksmithGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ],
+  "Equipment": [
+   "hammer-down.png",
+   "hammer-raised.png"
+  ],
+  "Projectiles": [
+   "sword.png"
+  ]
+ },
+ "audio": [
+  "forge.wav",
+  "sword-throw.wav"
+ ]
+}

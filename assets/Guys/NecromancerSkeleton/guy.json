@@ -1,0 +1,20 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 29,
+ "name": "Necromancer Skeleton",
+ "enum": "NecromancerSkeleton",
+ "folder": "NecromancerSkeleton",
+ "files": {
+  "Sprites": [
+   "idle.png",
+   "variant-1.png",
+   "variant-2.png",
+   "variant-3.png",
+   "variant-4.png",
+   "variant-5.png",
+   "variant-6.png",
+   "variant-7.png"
+  ]
+ },
+ "audio": []
+}

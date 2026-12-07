@@ -1,0 +1,30 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 28,
+ "name": "Chess Guy",
+ "enum": "Chess",
+ "folder": "ChessGuy",
+ "files": {
+  "Sprites": [
+   "cast.png",
+   "idle.png",
+   "victory.png"
+  ],
+  "Projectiles": [
+   "black-bishop.png",
+   "black-knight.png",
+   "black-pawn.png",
+   "black-rook.png",
+   "white-bishop.png",
+   "white-knight.png",
+   "white-pawn.png",
+   "white-queen.png",
+   "white-rook.png"
+  ]
+ },
+ "audio": [
+  "knight.wav",
+  "queen.wav",
+  "wood.wav"
+ ]
+}

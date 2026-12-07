@@ -1,0 +1,10 @@
+{
+ "guy": "Ping Pong Guy",
+ "profile": {
+  "role": "shooter",
+  "style": "zone",
+  "range": 5.0,
+  "threat": "line",
+  "returns": true
+ }
+}

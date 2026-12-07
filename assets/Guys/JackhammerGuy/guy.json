@@ -1,0 +1,13 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 50,
+ "name": "Jackhammer Guy",
+ "enum": "Jackhammer",
+ "folder": "JackhammerGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ]
+ },
+ "audio": []
+}

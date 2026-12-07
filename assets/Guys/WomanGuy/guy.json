@@ -1,0 +1,18 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 11,
+ "name": "Woman Guy",
+ "enum": "Woman",
+ "folder": "WomanGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ],
+  "Projectiles": [
+   "emoji.png"
+  ]
+ },
+ "audio": [
+  "throw.wav"
+ ]
+}

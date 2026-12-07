@@ -1,0 +1,14 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 26,
+ "name": "Necromancer Guy",
+ "enum": "Necromancer",
+ "folder": "NecromancerGuy",
+ "files": {
+  "Sprites": [
+   "cast.png",
+   "idle.png"
+  ]
+ },
+ "audio": []
+}

@@ -1,0 +1,19 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 32,
+ "name": "Detective Guy",
+ "enum": "Detective",
+ "folder": "DetectiveGuy",
+ "files": {
+  "Sprites": [
+   "idle.png",
+   "investigate.png"
+  ],
+  "Effects": [
+   "tape.png"
+  ]
+ },
+ "audio": [
+  "investigate.wav"
+ ]
+}

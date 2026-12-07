@@ -1,0 +1,23 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 5,
+ "name": "Drunk Guy",
+ "enum": "Drunk",
+ "folder": "DrunkGuy",
+ "files": {
+  "Sprites": [
+   "frame-01.png",
+   "frame-02.png",
+   "frame-03.png",
+   "frame-04.png",
+   "frame-05.png",
+   "frame-06.png"
+  ],
+  "Projectiles": [
+   "bottle.png"
+  ]
+ },
+ "audio": [
+  "voice.wav"
+ ]
+}

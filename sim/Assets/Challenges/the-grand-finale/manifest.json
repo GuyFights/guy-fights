@@ -1,0 +1,8 @@
+{
+ "format": "guy-fights.challenge",
+ "formatVersion": 1,
+ "id": "the-grand-finale",
+ "name": "The Grand Finale",
+ "order": 4,
+ "file": "challenge.json"
+}

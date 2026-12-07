@@ -1,0 +1,21 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 7,
+ "name": "Tired Guy",
+ "enum": "Tired",
+ "folder": "TiredGuy",
+ "files": {
+  "Sprites": [
+   "frame-01.png",
+   "frame-02.png"
+  ],
+  "Projectiles": [
+   "z.png",
+   "z.svg"
+  ]
+ },
+ "audio": [
+  "snore.wav",
+  "yawn.wav"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "guy": "Tennis Guy",
+ "profile": {
+  "role": "counter",
+  "style": "counter",
+  "reach": 0.55,
+  "threat": "contact",
+  "parries": true,
+  "dodges": false,
+  "moves": [
+   {
+    "when": [
+     "enemyShooter"
+    ],
+    "do": "keepRange",
+    "range": 3.5
+   },
+   {
+    "when": [
+     "always"
+    ],
+    "do": "approach"
+   }
+  ],
+  "requires": [
+   "interval",
+   "postCooldownDelay"
+  ]
+ }
+}

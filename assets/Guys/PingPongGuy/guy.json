@@ -1,0 +1,19 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 17,
+ "name": "Ping Pong Guy",
+ "enum": "PingPong",
+ "folder": "PingPongGuy",
+ "files": {
+  "Sprites": [
+   "attack.png",
+   "idle.png"
+  ],
+  "Projectiles": [
+   "ball.png"
+  ]
+ },
+ "audio": [
+  "bounce.wav"
+ ]
+}

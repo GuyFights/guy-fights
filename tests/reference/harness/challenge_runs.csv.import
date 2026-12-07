@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://88jajni7m8j4"
+
+[deps]
+
+files=["res://tests/reference/harness/challenge_runs.tier.translation", "res://tests/reference/harness/challenge_runs.ai.translation", "res://tests/reference/harness/challenge_runs.seed.translation", "res://tests/reference/harness/challenge_runs.end.translation", "res://tests/reference/harness/challenge_runs.seconds.translation", "res://tests/reference/harness/challenge_runs.hero.translation", "res://tests/reference/harness/challenge_runs.opponent.translation", "res://tests/reference/harness/challenge_runs.wave.translation"]
+
+source_file="res://tests/reference/harness/challenge_runs.csv"
+dest_files=["res://tests/reference/harness/challenge_runs.tier.translation", "res://tests/reference/harness/challenge_runs.ai.translation", "res://tests/reference/harness/challenge_runs.seed.translation", "res://tests/reference/harness/challenge_runs.end.translation", "res://tests/reference/harness/challenge_runs.seconds.translation", "res://tests/reference/harness/challenge_runs.hero.translation", "res://tests/reference/harness/challenge_runs.opponent.translation", "res://tests/reference/harness/challenge_runs.wave.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

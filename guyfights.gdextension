@@ -1,0 +1,13 @@
+[configuration]
+entry_symbol = "guy_fights_init"
+compatibility_minimum = "4.7"
+
+[libraries]
+windows.debug.x86_64 = "res://bin/guyfights.dll"
+windows.release.x86_64 = "res://bin/guyfights.dll"
+android.arm64 = "res://bin/libguyfights.android.arm64-v8a.so"
+android.x86_64 = "res://bin/libguyfights.android.x86_64.so"
+web.wasm32.nothreads = "res://bin/guyfights.web.wasm"
+linux.x86_64 = "res://bin/libguyfights.linux.x86_64.so"
+macos = "res://bin/libguyfights.macos.dylib"
+ios.arm64 = "res://bin/libguyfights.ios.dylib"

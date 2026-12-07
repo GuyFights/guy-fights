@@ -1,0 +1,8 @@
+{
+ "format": "guy-fights.challenge",
+ "formatVersion": 1,
+ "id": "lights-camera-action",
+ "name": "Lights, Camera, Action!",
+ "order": 3,
+ "file": "challenge.json"
+}

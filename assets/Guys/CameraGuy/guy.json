@@ -1,0 +1,20 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 38,
+ "name": "Camera Guy",
+ "enum": "Camera",
+ "folder": "CameraGuy",
+ "files": {
+  "Sprites": [
+   "idle-right.png",
+   "idle.png"
+  ],
+  "Effects": [
+   "stun-star.png"
+  ]
+ },
+ "audio": [
+  "flash.wav",
+  "focus.wav"
+ ]
+}

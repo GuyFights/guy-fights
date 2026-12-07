@@ -1,0 +1,31 @@
+config_version=5
+
+[application]
+
+config/name="Guy Fights"
+config/version="1.0.0"
+config/icon="res://icon.png"
+boot_splash/show_image=false
+boot_splash/bg_color=Color(0.08235294, 0.60784316, 0.8156863, 1)
+config/features=PackedStringArray("4.7")
+run/main_scene="res://menus/menus.tscn"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=800
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+
+[importer_defaults]
+
+texture={
+"compress/mode": 0,
+"mipmaps/generate": true
+}

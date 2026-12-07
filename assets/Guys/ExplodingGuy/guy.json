@@ -1,0 +1,21 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 24,
+ "name": "Exploding Guy",
+ "enum": "Exploding",
+ "folder": "ExplodingGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ],
+  "Effects": [
+   "explosion.png",
+   "fuse-digits.png",
+   "scorch.png"
+  ]
+ },
+ "audio": [
+  "explosion.wav",
+  "fuse-tick.wav"
+ ]
+}

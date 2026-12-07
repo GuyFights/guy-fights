@@ -1,0 +1,10 @@
+{
+ "guy": "Guy with No Name",
+ "profile": {
+  "role": "shooter",
+  "style": "zone",
+  "range": 5.0,
+  "threat": "line",
+  "align": true
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 8,
+ "name": "Business Guy",
+ "enum": "Business",
+ "folder": "BusinessGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ],
+  "Projectiles": [
+   "briefcase.png",
+   "paper.png",
+   "paper.svg"
+  ]
+ },
+ "audio": [
+  "throw.wav"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 0,
+ "name": "Test Guy",
+ "enum": "Test",
+ "folder": "TestGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ]
+ },
+ "audio": []
+}

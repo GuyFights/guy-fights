@@ -1,0 +1,23 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 13,
+ "name": "Boxing Guy",
+ "enum": "Boxing",
+ "folder": "BoxingGuy",
+ "files": {
+  "Sprites": [
+   "frame-01.png",
+   "frame-02.png",
+   "frame-03.png",
+   "frame-04.png"
+  ],
+  "Equipment": [
+   "arm-main-blur.png",
+   "arm-trail-blur.png",
+   "arm.png"
+  ]
+ },
+ "audio": [
+  "hit.wav"
+ ]
+}

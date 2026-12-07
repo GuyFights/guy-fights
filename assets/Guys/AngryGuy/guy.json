@@ -1,0 +1,18 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 6,
+ "name": "Angry Guy",
+ "enum": "Angry",
+ "folder": "AngryGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ],
+  "Projectiles": [
+   "middle-finger.png"
+  ]
+ },
+ "audio": [
+  "voice.wav"
+ ]
+}

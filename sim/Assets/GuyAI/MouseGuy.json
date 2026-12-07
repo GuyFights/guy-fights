@@ -1,0 +1,9 @@
+{
+ "guy": "Mouse Guy",
+ "profile": {
+  "role": "melee",
+  "style": "brawl",
+  "reach": 1.5,
+  "threat": "line"
+ }
+}

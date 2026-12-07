@@ -1,0 +1,258 @@
+{
+ "format": "guy-fights-mod/2",
+ "id": "test-pack",
+ "name": "Test Pack",
+ "version": "1.0.0",
+ "description": "The Guy pack the tests use: the numbers of the optional pack's Guys, with plain pictures and no names of its own.",
+ "guys": [
+  {
+   "slot": 41,
+   "name": "Pack Guy A",
+   "damage": 155,
+   "hp": 1000,
+   "interval": 0,
+   "size": 0,
+   "spin": 0,
+   "origin": [
+    0.5,
+    0.5
+   ],
+   "secret": true,
+   "ability": "none",
+   "speed": 840,
+   "minSpeed": 253,
+   "maxSpeed": 276,
+   "width": 126.4,
+   "height": 162.4,
+   "movement": "Normal",
+   "values": {
+    "act": 1,
+    "actCost": 22,
+    "range": 0.42,
+    "minDamage": 140,
+    "maxDamage": 170,
+    "interval": 3.0,
+    "poseSeconds": 0.25,
+    "idleFrame": 0,
+    "attackFrame": 1,
+    "guardFrame": 2
+   },
+   "frames": [
+    {
+     "file": "Sprites/idle.png",
+     "width": 1,
+     "height": 1,
+     "left": 0,
+     "top": 0
+    },
+    {
+     "file": "Sprites/attack.png",
+     "width": 1,
+     "height": 1,
+     "left": 0,
+     "top": 0
+    },
+    {
+     "file": "Sprites/guard.png",
+     "width": 1,
+     "height": 1,
+     "left": 0,
+     "top": 0
+    }
+   ],
+   "balance": {
+    "classicHp": 1150,
+    "hp": 1000,
+    "classicDamage": 225,
+    "damage": 165,
+    "classicSpeed": 264.5,
+    "speed": 243.8
+   },
+   "description": "A Guy of the test pack."
+  },
+  {
+   "slot": 42,
+   "name": "Pack Guy B",
+   "damage": 170,
+   "hp": 1000,
+   "interval": 0,
+   "size": 0,
+   "spin": 0,
+   "origin": [
+    0.5,
+    0.5
+   ],
+   "secret": true,
+   "ability": "none",
+   "speed": 840,
+   "minSpeed": 253,
+   "maxSpeed": 276,
+   "width": 126.4,
+   "height": 162.4,
+   "movement": "Normal",
+   "values": {
+    "act": 2,
+    "actCost": 43,
+    "range": 0.48,
+    "minDamage": 160,
+    "maxDamage": 180,
+    "interval": 3.0,
+    "poseSeconds": 0.25,
+    "idleFrame": 0,
+    "attackFrame": 1,
+    "guardFrame": 2
+   },
+   "frames": [
+    {
+     "file": "Sprites/idle.png",
+     "width": 1,
+     "height": 1,
+     "left": 0,
+     "top": 0
+    },
+    {
+     "file": "Sprites/attack.png",
+     "width": 1,
+     "height": 1,
+     "left": 0,
+     "top": 0
+    },
+    {
+     "file": "Sprites/guard.png",
+     "width": 1,
+     "height": 1,
+     "left": 0,
+     "top": 0
+    }
+   ],
+   "balance": {
+    "classicHp": 1150,
+    "hp": 1000,
+    "classicDamage": 225,
+    "damage": 165,
+    "classicSpeed": 264.5,
+    "speed": 243.8
+   },
+   "arcFrameSeconds": 0.03,
+   "description": "A Guy of the test pack."
+  },
+  {
+   "slot": 43,
+   "name": "Pack Guy C",
+   "damage": 145,
+   "hp": 1000,
+   "interval": 0,
+   "size": 0,
+   "spin": 0,
+   "origin": [
+    0.5,
+    0.5
+   ],
+   "secret": true,
+   "ability": "none",
+   "speed": 840,
+   "minSpeed": 253,
+   "maxSpeed": 276,
+   "width": 126.4,
+   "height": 162.4,
+   "movement": "Normal",
+   "values": {
+    "act": 3,
+    "actCost": 27,
+    "range": 0.42,
+    "minDamage": 130,
+    "maxDamage": 160,
+    "interval": 3.0,
+    "poseSeconds": 0.25,
+    "idleFrame": 0,
+    "attackFrame": 1,
+    "guardFrame": 2
+   },
+   "frames": [
+    {
+     "file": "Sprites/idle.png",
+     "width": 1,
+     "height": 1,
+     "left": 0,
+     "top": 0
+    },
+    {
+     "file": "Sprites/attack.png",
+     "width": 1,
+     "height": 1,
+     "left": 0,
+     "top": 0
+    },
+    {
+     "file": "Sprites/guard.png",
+     "width": 1,
+     "height": 1,
+     "left": 0,
+     "top": 0
+    }
+   ],
+   "balance": {
+    "classicHp": 1100,
+    "hp": 950,
+    "classicDamage": 195,
+    "damage": 135,
+    "classicSpeed": 264.5,
+    "speed": 243.8
+   },
+   "description": "A Guy of the test pack."
+  }
+ ],
+ "pack": {
+  "group": "Pack Guys",
+  "groupOne": "Pack Guy",
+  "groupAbout": "One of the test pack's Guys.",
+  "achievement": {
+   "id": "pack-guys",
+   "name": "Pack Guys",
+   "description": "Unlock the pack's Guys."
+  },
+  "tpMeter": "Meter",
+  "theme": {
+   "id": "test-theme",
+   "name": "Test",
+   "label": "Test (Pack)",
+   "dark": true,
+   "setting": "Test Pack Theme",
+   "settingHelp": "The test pack's theme.",
+   "colors": {
+    "background": "#101010",
+    "inside": "#101010",
+    "outline": "#00c000",
+    "text": "#ffffff"
+   }
+  },
+  "music": {
+   "room": "Audio/tone.ogg",
+   "menu": "Audio/tone.ogg",
+   "fight": "Audio/tone.ogg"
+  },
+  "secret": {
+   "tree": "Secret/tree.png",
+   "panel": "Secret/panel.png",
+   "blip": "Audio/tone.ogg",
+   "eggSound": "Audio/tone.ogg",
+   "eggIcon": "Secret/egg.png",
+   "lines": {
+    "tree": "(Something stands here.)",
+    "treeAfter": "(Nothing stands here now.)",
+    "offer": "(It offers you something.)",
+    "received": "(You received a prize.)",
+    "yes": "Yes",
+    "no": "No"
+   }
+  },
+  "credits": [
+   "Test pack credits line."
+  ],
+  "changelog": {
+   "0.7.1": [
+    "Test pack changelog line."
+   ]
+  }
+ }
+}

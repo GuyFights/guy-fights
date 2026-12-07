@@ -1,0 +1,9 @@
+{
+ "guy": "Necromancer Guy",
+ "profile": {
+  "role": "summoner",
+  "style": "kite",
+  "range": 5.0,
+  "threat": "none"
+ }
+}

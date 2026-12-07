@@ -1,0 +1,23 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 14,
+ "name": "Magician Guy",
+ "enum": "Magician",
+ "folder": "MagicianGuy",
+ "files": {
+  "Sprites": [
+   "frame-01.png",
+   "frame-02.png"
+  ],
+  "Projectiles": [
+   "rabbit.png"
+  ],
+  "Effects": [
+   "smoke.png"
+  ]
+ },
+ "audio": [
+  "rabbit.wav",
+  "random-item.wav"
+ ]
+}

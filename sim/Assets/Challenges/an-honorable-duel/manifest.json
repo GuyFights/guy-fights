@@ -1,0 +1,8 @@
+{
+ "format": "guy-fights.challenge",
+ "formatVersion": 1,
+ "id": "an-honorable-duel",
+ "name": "An Honorable Duel",
+ "order": 2,
+ "file": "challenge.json"
+}

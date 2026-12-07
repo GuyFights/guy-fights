@@ -1,0 +1,108 @@
+{
+ "format": "guy-fights.challenge-data",
+ "formatVersion": 1,
+ "id": "a-thorny-situation",
+ "name": "A Thorny Situation",
+ "difficulty": "Medium",
+ "rating": 2,
+ "quickWin": 3,
+ "left": "Boxing Guy",
+ "right": "Suspicious Cactus",
+ "rule": "gloves",
+ "modifier": "No Gloves",
+ "summary": "No gloves: little health, faster punches, a spiny opponent.",
+ "limit": 0,
+ "tuning": {
+  "heroHp": 300,
+  "gloveInterval": 0.7,
+  "foePower": 0.9,
+  "foeHp": 800,
+  "foeAi": 2
+ },
+ "tiers": {
+  "easy": {
+   "foePower": 0.8,
+   "foeHp": 700,
+   "foeAi": 1
+  },
+  "normal": {},
+  "hard": {
+   "foePower": 1.05,
+   "foeHp": 1050,
+   "foeAi": 3
+  },
+  "expert": {
+   "foePower": 1.15,
+   "foeHp": 1200,
+   "foeAi": 4
+  }
+ },
+ "unlocks": "Suspicious Cactus",
+ "description": "I decided that a cactus would make an excellent training partner. It turns out that punching a cactus is not particularly enjoyable.",
+ "objectives": [
+  "Defeat Suspicious Cactus as Boxing Guy."
+ ],
+ "changes": [
+  "Boxing Guy has 300 maximum HP.",
+  "His punch and flurry intervals are 30% shorter.",
+  "Beating this Challenge unlocks Suspicious Cactus as a Special Guy."
+ ],
+ "area": {
+  "format": "guy-fights.area-layout",
+  "formatVersion": 1,
+  "name": "The Desert Gym",
+  "width": 20,
+  "height": 16,
+  "windDegrees": 0,
+  "tiles": [
+   "......##............",
+   "......##............",
+   "......##............",
+   "......##............",
+   "......##............",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "............##......",
+   "............##......",
+   "............##......",
+   "............##......",
+   "............##......"
+  ],
+  "zones": [
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "....................",
+   "...................."
+  ],
+  "spawns": [
+   {
+    "x": 2,
+    "y": 3,
+    "team": 0,
+    "slot": 0
+   },
+   {
+    "x": 17,
+    "y": 12,
+    "team": 1,
+    "slot": 0
+   }
+  ]
+ }
+}

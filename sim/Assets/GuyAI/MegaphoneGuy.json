@@ -1,0 +1,9 @@
+{
+ "guy": "Megaphone Guy",
+ "profile": {
+  "role": "caster",
+  "style": "zone",
+  "range": 4.0,
+  "threat": "area"
+ }
+}

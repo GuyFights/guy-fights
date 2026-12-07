@@ -1,0 +1,6 @@
+Account1
+server	https://guyfights.pages.dev
+user	second-example
+revision	3
+updated	0
+cookie	session	not-a-real-token

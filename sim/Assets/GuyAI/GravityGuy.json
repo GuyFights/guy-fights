@@ -1,0 +1,10 @@
+{
+ "guy": "Gravity Guy",
+ "profile": {
+  "role": "counter",
+  "style": "counter",
+  "reach": 0.55,
+  "threat": "none",
+  "parries": true
+ }
+}

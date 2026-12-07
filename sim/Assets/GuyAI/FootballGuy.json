@@ -1,0 +1,16 @@
+{
+ "guy": "Football Guy",
+ "profile": {
+  "role": "melee",
+  "style": "brawl",
+  "reach": 8.0,
+  "threat": "charge",
+  "commitFrom": [
+   "footballCharge"
+  ],
+  "requires": [
+   "interval",
+   "footballCharge"
+  ]
+ }
+}

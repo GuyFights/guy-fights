@@ -1,0 +1,6 @@
+hash_sweep|hash_sweep|{out}hash_sweep_report.txt
+challenge_bots|challenge_sim|--seeds 10 --report {out}challenge_report.md --runs {out}challenge_runs.csv --json {out}challenge_summary.json
+ai_guys|ai_sim|guys 4 1 45
+ai_levels|ai_sim|levels 2 40
+henchmen_guys|henchmen_sim|--mode guys --seconds 90
+henchmen_waves|henchmen_sim|--mode guys --waves --seconds 90

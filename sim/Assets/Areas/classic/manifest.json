@@ -1,0 +1,9 @@
+{
+ "format": "guy-fights.area",
+ "formatVersion": 1,
+ "id": "classic",
+ "name": "Classic Box",
+ "classic": true,
+ "order": 0,
+ "file": "area.json"
+}

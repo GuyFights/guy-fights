@@ -1,0 +1,3 @@
+#pragma once
+// Generated from Assets/GuyAI (levels.json and one file per Guy) by CMake. Do not edit.
+inline constexpr const char* guyAiJson=R"gfaijson(@GF_GUY_AI@)gfaijson";

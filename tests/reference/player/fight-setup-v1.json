@@ -1,0 +1,39 @@
+{
+ "format": "guy-fights.fight-setup",
+ "formatVersion": 1,
+ "teams": 0,
+ "hpMode": true,
+ "participation": 0,
+ "waves": false,
+ "limit": 0,
+ "henchmenAi": false,
+ "henchmenLevel": 2,
+ "layout": "classic",
+ "areaAdvanced": 1.5,
+ "slots": [
+  {
+   "kind": 2,
+   "guy": 13,
+   "team": 0,
+   "difficulty": 2
+  },
+  {
+   "kind": 0,
+   "guy": 6,
+   "team": 1,
+   "difficulty": 2
+  },
+  {
+   "kind": 0,
+   "guy": 10,
+   "team": 2,
+   "difficulty": 2
+  },
+  {
+   "kind": 0,
+   "guy": 13,
+   "team": 3,
+   "difficulty": 2
+  }
+ ]
+}

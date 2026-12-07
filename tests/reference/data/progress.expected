@@ -1,0 +1,67 @@
+{
+ "format": "guy-fights.progress-save",
+ "formatVersion": 1,
+ "gameVersion": "1.0.0",
+ "exportedAt": 1700000000000,
+ "settings": {
+  "schema": 1,
+  "version": "1.0.0",
+  "build": 0,
+  "savedAt": 1700000000000,
+  "fields": {
+   "fpsInput": "144",
+   "themeInput": "simple-dark"
+  },
+  "matchSpeed": 2.5,
+  "challenges": {
+   "completed": {
+    "the-last-firework": {
+     "completedAt": 1700000000001,
+     "wins": 3,
+     "times": []
+    }
+   },
+   "tiers": {}
+  },
+  "achievements": {
+   "matchesStarted": 0,
+   "matchesFinished": 0,
+   "wins": 4,
+   "teamMatch": false,
+   "zoneCreated": false,
+   "guyCreated": false,
+   "modEnabled": false,
+   "suddenDeath": false,
+   "boxingMatch": false,
+   "clearLoser": false,
+   "treeRoom": false,
+   "eggReceived": false,
+   "deltaGuys": false,
+   "groovy": false,
+   "unlocked": {
+    "first-win": 0
+   }
+  },
+  "stats": {
+   "started": 7,
+   "simulations": 2,
+   "fights": 5,
+   "finished": 6,
+   "won": 3,
+   "lost": 2,
+   "drawn": 0,
+   "suddenDeaths": 0,
+   "streak": 0,
+   "bestStreak": 2,
+   "seconds": 321.5,
+   "longest": 99,
+   "since": 1700000000000,
+   "guys": {
+    "Boxing Guy": 4
+   }
+  },
+  "delta": {
+   "guys": true
+  }
+ }
+}

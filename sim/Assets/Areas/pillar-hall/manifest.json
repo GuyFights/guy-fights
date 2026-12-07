@@ -1,0 +1,9 @@
+{
+ "format": "guy-fights.area",
+ "formatVersion": 1,
+ "id": "pillar-hall",
+ "name": "Pillar Hall",
+ "classic": false,
+ "order": 1,
+ "file": "area.json"
+}

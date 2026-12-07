@@ -1,0 +1,104 @@
+{
+ "format": "guy-fights.challenge-data",
+ "formatVersion": 1,
+ "id": "the-grand-finale",
+ "name": "The Grand Finale",
+ "difficulty": "Hard",
+ "rating": 2,
+ "quickWin": 8,
+ "left": "Fireworks Guy",
+ "right": "Camera Guy",
+ "rule": "overload",
+ "modifier": "Spotlight Showdown",
+ "summary": "Camera Guy is far tougher than usual, and there is nowhere to hide from the flashes.",
+ "limit": 0,
+ "tuning": {
+  "foeHp": 3000,
+  "foePower": 2.5,
+  "foeAi": 2,
+  "heroPower": 0.5
+ },
+ "tiers": {
+  "easy": {
+   "foeAi": 1,
+   "heroPower": 0.6
+  },
+  "normal": {},
+  "hard": {
+   "foeAi": 3
+  },
+  "expert": {
+   "foeAi": 4
+  }
+ },
+ "description": "My spectacular fireworks display has turned into a competition, because Camera Guy\u2019s flashes keep stealing my spotlight.",
+ "objectives": [
+  "Defeat Camera Guy as Fireworks Guy."
+ ],
+ "changes": [
+  "Camera Guy has 3000 HP and deals 250% damage.",
+  "Fireworks Guy deals 50% damage."
+ ],
+ "area": {
+  "format": "guy-fights.area-layout",
+  "formatVersion": 1,
+  "name": "The Launch Pad",
+  "width": 18,
+  "height": 18,
+  "windDegrees": 0,
+  "tiles": [
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   ".....###..........",
+   ".....#............",
+   ".....#............",
+   "..................",
+   "..................",
+   "............#.....",
+   "............#.....",
+   "..........###.....",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   ".................."
+  ],
+  "zones": [
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   ".................."
+  ],
+  "spawns": [
+   {
+    "x": 2,
+    "y": 7,
+    "team": 0,
+    "slot": 0
+   },
+   {
+    "x": 15,
+    "y": 10,
+    "team": 1,
+    "slot": 0
+   }
+  ]
+ }
+}

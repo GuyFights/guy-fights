@@ -1,0 +1,7 @@
+GuyFightsMusic	1
+builtin	0
+settings	0	0	0	1	1	0	1	1	0.20000000000000001	0	0	1
+playlist	my-music	My Music
+playlist	fight-music	Fight Music
+slot	menu	my-music		0	-1
+slot	fight	fight-music		0	-1

@@ -1,0 +1,9 @@
+{
+ "format": "guy-fights.area",
+ "formatVersion": 1,
+ "id": "plus-arena",
+ "name": "Plus Arena",
+ "classic": false,
+ "order": 2,
+ "file": "area.json"
+}

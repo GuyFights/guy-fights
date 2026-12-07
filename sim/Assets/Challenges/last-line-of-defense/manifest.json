@@ -1,0 +1,8 @@
+{
+ "format": "guy-fights.challenge",
+ "formatVersion": 1,
+ "id": "last-line-of-defense",
+ "name": "Last Line of Defense",
+ "order": 10,
+ "file": "challenge.json"
+}

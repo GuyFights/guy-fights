@@ -1,0 +1,350 @@
+Changelog
+1.0.0 - The Farewell Update
+Changes since 0.7.1
+The last update
+This is the last version of Guy Fights. Development has ended, and the code is open on GitHub for anyone who wants to make their own version.
+Guy Fights is a fan game inspired by spenntf2's TikTok series. It is not affiliated with or endorsed by spenntf2.
+A new engine and more platforms
+Guy Fights was rebuilt from the ground up, first in C++ and then with the Godot engine. It is no longer a web page: it is a game for Windows, Linux, macOS, Android and iPhone or iPad, and it still plays in the browser.
+Windows, Linux and macOS have an installer and a portable version that runs without installing.
+A fight plays out exactly the same on every platform, because the game does its own math. 410 recorded fights are checked step by step to prove it.
+The game starts much faster and uses far less memory. Pictures are loaded when they are first needed, and big fights no longer stutter.
+There is no engine splash screen: the game opens straight to the title.
+Online features removed
+Accounts, cloud saves, the Mod Browser, Feedback and the news notice are gone. The game works fully offline and makes no network requests.
+Saves from earlier versions still load. Old account files are left untouched and are not read.
+Mods, themes and progress saves are still installed or moved from files.
+Title screen and main menu
+New title screen and main menu, with Guys drifting in the background and idle fights between them.
+The menus were redrawn in the look of the old web game and fill the whole window. Game Mode has bigger tiles, and Quit Game is on the main menu.
+Small windows (Credits, Changelog, Guypedia, Stats and others) open over the main menu.
+New Guys
+The Guy in Charge walks out of the Area and back in through a side, as in the series, and his Henchmen deal 50 damage per hit.
+Dr. Guy throws one syringe at a time. It lands empty, turns green, and heals the Guy who picks it up.
+RC Car Guy, Weather Guy, Mouse Guy and Jackhammer Guy join the roster.
+Variants
+Some Guys have variants, chosen in Customize Guy and described in their Guypedia page: Fly Swatter Guy (a Tennis Guy with an electric fly swatter) and Time Traveler Guy? (a Time Traveler Guy who is visited by other versions of himself every 10 seconds).
+WIP Guys
+Unfinished Guys have their own WIP Guys section at the end of Choose a Guy and a yellow WIP tag in the Guypedia: Knight Guy, Guitar Guy, RC Car Guy, Weather Guy, Mouse Guy and Jackhammer Guy. They still play, and Random can still choose them.
+Guy changes from the series
+Every Guy moves 1.2 times faster. Speeds set on purpose (mod Guys and Guys made in Create a Guy) are kept as they are.
+Boxing Guy's punch deals 125 damage.
+Football Guy walks at 138 to 181 instead of the shared speed.
+Drunk Guy and Woman Guy throw every 1.5 seconds.
+Mouse Guy moves at 255 to 340.
+Tennis Guy swings his racket at Guys in reach every 0.55 seconds, as well as returning shots. He has four poses and shock sparks.
+Guitar Guy plays his song in the fight, with flames, held-note chains, highway lines and a pull ring. A player plays him with five lanes, one input for each lane.
+Tired Guy yawns under his blanket at the start of a fight before he falls asleep.
+New Guy pictures
+Blacksmith Guy, Camera Guy, Dr. Guy, Guitar Guy and Weather Guy have new high-resolution pictures. Blacksmith Guy's hammer is now a separate piece drawn over his body.
+Jackhammer Guy has a new picture.
+The blue fringes around the old Guy pictures were cleaned off.
+Game Mode: Fight
+Fight against the Computer or other players, with four Computer levels: Easy, Medium, Hard and Expert.
+Pick teams, rules and an Area layout in steps. Every Guy with a choice has an Edit button to change his variant, skin, HP, attack, size, speed and cooldowns.
+Who fights: One at a time (the next teammate walks in from the side when a Guy is defeated) or Everyone at once.
+A 3, 2, 1 countdown starts every fight, and a result screen follows it. The music can start after the countdown.
+An aim arrow shows where a shot will go. It follows the mouse, the right stick, the aim keys or touch, and Auto Aim is on by default for mouse and controller players.
+Game Mode: Henchmen
+A new mode: your Guys fight together on one team against the Henchmen.
+Henchmen Spawn Type: Keep Appearing (up to three at once, at random times) or Waves. Henchmen Amount: Endless, or a set number.
+Henchmen bounce around the Area by default, or chase you with a Computer level. They come in eight looks and punch with an arm that turns toward the Guy they hit.
+A timer and a kill count sit at the bottom of the screen.
+Game Mode: Challenges
+Challenges have four difficulty tiers: Easy, Normal, Hard and Expert. Records and best times are kept for each tier, and earlier records count as Normal.
+Every Challenge has a new Area layout made for it. The Abusive Relationship arena has no Mud.
+The Challenges list is laid out like the Guypedia, sorted by difficulty, with All, Completed and New filters and a lock on locked rewards.
+Each Challenge shows its objectives, what is different, the tier's numbers, a fight preview, the arena map and best times. The story and full rules are behind Full description.
+Play starts a Challenge at once. The result screen has Retry, Next Challenge, Challenge List and Main Menu.
+After three losses in a row, the game offers help (+50% HP, and more time where there is a limit). After a very quick win it suggests the next tier. Both can be switched off.
+Suspicious Cactus is unlocked by clearing A Thorny Situation on Normal or higher.
+"More challenges are coming in the next update!" is gone.
+Simulation Mode
+Match Preparation was redesigned like the Game Mode menus, with a General tab for the most important options.
+Match Speed and per-Guy speed, Disable attack cooldown, Guy outlines, team names and colors, and HP and attack per slot.
+Esc and B in Match Settings return to the Simulation home screen, which shows larger matches and has Change Guys.
+Areas and layouts
+Seven built-in Area layouts were redesigned, and Small, Medium and Large redraw them on a bigger grid instead of stretching them.
+The layout creator draws walls and zones (ice, lava, wind and others) with the mouse, keyboard or controller, with spawn and Henchman markers, undo and redo, mirroring, and export.
+The Original Area size matches the series videos.
+Guys and Henchmen can enter from either side of the Area.
+Players and controls
+Every player has their own input: keyboard, mouse, Keyboard + Mouse, controller or touch. Join Player adds a player during setup.
+Controllers work in every menu, and buttons can be remapped.
+Touch screens have on-screen fight controls. Swipe to scroll a list, and a tap presses a button when the finger lifts.
+Keyboard shortcuts were added for the menus and fights.
+Music Player
+Menus and fights have separate playlists. Volume and progress are sliders, and the Music Player opens from the Game menu.
+Videos (MP4 and WebM) can be imported as music when ffmpeg is on the computer. The game does not download anything.
+The menus stay quiet until you choose music. The Phantom menu track is removed.
+Settings
+The Settings screen was redesigned in the game's own look, with a description under each setting.
+Themes: Classic, Night, Sunrise, Candy, Forest, Lava, Grape and Cyber, each Light or Dark or following the system. Custom themes and theme pictures load from ZIP files.
+Graphics: render resolution, game size, lighting, shadows, texture filtering, unlimited FPS, brightness, contrast and colorblind filters.
+Audio: output device, a custom Sudden Death sound, and separate volumes.
+Number settings have sliders, and pressing a number opens a keypad.
+Every setting shown now does something. Settings that do not apply to this version are no longer shown.
+Guypedia, Stats and more
+Guypedia: an article for every Guy, with an infobox, variants and the Series Release order. Original Guys are now called Classic Guys everywhere.
+Stats: matches played and an Achievements section. There is a new Groovy achievement and a secret code that plays a video.
+Create a Guy: make your own Guy and save it as a mod.
+Skins can be chosen for Guys, and mods can add skins, themes, music and Area zones.
+Mods load from .pak and .zip files.
+Progress saves can be exported and imported, including the old web game's saves.
+The Changelog lists every version, including the 0.7.0 Update.
+Hidden Guys
+The three hidden party Guys, with their theme, music and encounter, moved to the separate Deltarune Pack. Without the pack their slots stay hidden.
+0.7.1 - Last Hotfix Before Recode
+Changes since 0.7.0
+Music compatibility follow-up
+Neocities music playback now uses Web Audio to work with its hosting policy.
+Removed the Limited edition Notice button.
+Reset music to Default playlists restores both menus and fights while keeping imported music.
+Theme songs are appended to Default and loop individually.
+Navigation and music follow-up
+Controller player panes hide the on-screen Back buttons, including popup Back buttons; controller Back/B still works. Keyboard panes retain their Back buttons.
+The Repeat control now has a loop icon, a visible border and a distinct dropdown.
+While a mod downloads, its Download/Update button reads Downloading... and stays disabled. The download no longer puts Loading at the top of the Mods page.
+New music settings default to Play the fight playlist. Existing explicit Stop preferences and legacy disabled automatic-battle preferences are preserved.
+When a theme with music is selected while a playlist is playing, its song is appended to the end of that playing playlist, selected immediately and looped on its own. The prior playlist entries and queue remain intact; repeated selection does not duplicate the theme entry. Theme audio is retained in local music storage when available.
+Additional 0.7.1 fixes
+Unified all 12 Challenge previews using the same live composition, including Abusive Relationship and Family Traditions. Challenge descriptions are enclosed in quotation marks.
+Abusive Relationship now uses 1000 HP for both Guys; removed the old 5000-HP modifier from its Challenge changes.
+An Honorable Duel: Pirate Guy automatically turns with his cutlass; the disabled flintlock and its secondary action are hidden.
+Last Line of Defense uses the regular team-roster presentation with team headings, wave-numbered slots and four waiting reserves. Only the first two Henchmen appear in the prep arena.
+Camera Guy reserves his complete attack cooldown when the move begins. Releasing and repeatedly tapping attack no longer skips it: 5 seconds in Balanced and 3.4 seconds in Classic.
+Balanced Blacksmith Guy gains 20 bonus damage per nearby forge hit instead of 10, with a nearby-earned cap of 480 instead of 240. Distant forging keeps 10 per hit and its 240 cap; a larger already-earned bonus is retained when an opponent moves away.
+Balanced Fireworks Guy has a 2.2-second interval between wall-mounted fireworks for both player and AI. The normal one-second attached fuse remains unchanged.
+Theme music now shows its actual duration and current playhead in the Music Player and mini-players. The position slider seeks the active theme source, and pause/resume preserves its position.
+Challenges
+Added a separate Objectives section for every challenge and rewrote challenge descriptions in the first person.
+A Thorny Situation now puts the player in control of Boxing Guy against Suspicious Cactus. Boxing Guy retains the challenge’s 300 HP and 30% shorter punch and flurry intervals.
+An Honorable Duel now puts the player in control of Pirate Guy against Knight Guy. The flintlock remains disabled and the fighters still begin close together.
+Suspicious Cactus is now a Special Guy unlocked by completing A Thorny Situation. Existing completion records also unlock him, and the first win shows an unlock message.
+Timed challenges use the normal match timer. The Last Firework has 45 seconds and The Perfect Shot has 60 seconds; time expiring while opponents remain counts as a loss. Challenge results no longer wait for the ordinary winner-focus sequence.
+The Wrong Treasure: Pirate Guy starts with 500 HP. Treasure heals up to 100 HP per claim instead of a single 250-HP heal, respawns after 3 seconds at a new position away from the player, and allows at most 5 claims.
+Last Line of Defense: each Henchman still has 300 HP, but contact damage increases from 40 to 500 and movement speed from 217.5–250 to 300–340.
+The Blacksmith’s Challenge: Blacksmith Guy’s challenge HP increases from 1000 to 2000. The existing 25% strike-damage increase every 12 seconds, capped at 250%, remains.
+Fireworks Guy’s challenges respect the selected movement-control settings instead of forcing automatic movement.
+Character selectors refresh when challenge state changes, so newly unlocked Guys become available without reloading.
+Balanced mode
+Camera Guy’s full flash-and-vision cycle increases from 3.4 to 5 seconds. Classic keeps the 3.4-second cycle.
+Blacksmith Guy continues forging while his sword is readied or swinging in Balanced mode, so his damage bonus can keep rising near an opponent. Classic forging behavior is unchanged.
+Knight Guy HP: 1000 → 900; Guitar Guy HP: 1000 → 850; Fireworks Guy HP: 1000 → 850; Camera Guy HP: 1000 → 1350.
+Drunk Guy HP: 1100 → 950.
+Ping Pong Guy damage multiplier: 1.75 → 2.4 (listed attack value 70 → 96).
+Ghost Guy HP: 1250 → 1400; damage multiplier: 1.6 → 2 (listed attack value 12 → 15).
+Priest Guy HP: 1050 → 1350; damage multiplier: 1.05 → 1.15 (listed attack value 204.8 → 224.3).
+These roster changes affect Balanced mode only. The listed Guys’ movement speeds are unchanged.
+Music Player
+Menu and fight playback now have separate playlists, queues, playback positions and histories, with a Menus/Fights selector in the player.
+Added a During a fight setting: Stop the music or Play the fight playlist. New music settings default to playing the fight playlist.
+Existing music preferences migrate: enabled automatic battle playback retains its playlist; menu music resumes after returning from a fight.
+Added offline MP4, M4V and WebM audio import, converting supported video audio on the device without an external service. Codec support depends on the browser.
+Updated music controls, playback transitions and UI translations; retained the live build’s existing translations.
+Local package and release metadata
+Updated the visible version, browser title, mod-compatibility version, save version and download filename to 0.7.1. The previous code still reported 0.6.0 internally.
+Updated cache tags and the offline cache version, and rebuilt the source-export mirror from this package so in-game exports include the updated game and changelog.
+Preserved direct local launch: extract the ZIP and open Play.cmd, index.html or game.html. No Python or local server is required.
+Updated the Balanced Mode, Challenges and Reference Guy Pack documentation. The live build’s cloud-account and language-startup fixes are retained.
+0.7.0 — Full Release Preparation Update
+Changes since 0.6.0
+Added six Guys: Knight Guy, Fireworks Guy, Guitar Guy, Camera Guy, Suspicious Cactus and Pirate Guy, with sprites, sounds, attacks, player controls and .guy export support. They are available in Classic and Balanced matches, saved setups and mixed teams.
+Knight Guy swings an axe downward only when an opponent is close, and uses a shield and helmet. Fireworks Guy attaches a firework only when he bounces off an Area wall; it waits about one second, then launches inward. Camera Guy flips with his camera toward opponents, flashes, and damages only opponents inside the visible cone.
+Guitar Guy plays a five-lane note chart that follows the reference footage. Approaching notes pull nearby Guys toward the hit position. When controlled by a player, notes arrive automatically but only damage opponents when the attack button is pressed within the hit window; missed notes deal no damage.
+Suspicious Cactus fires spikes in the direction it faces, and spikes stay embedded in the Guys they hit. Pirate Guy keeps his body fixed, with a cutlass on the left and a flintlock on the right that fires three spread bullets. Both weapons have separate, remappable attack buttons.
+Added ten Challenges with stories, objectives and previews: An Honorable Duel, Lights, Camera, Action!, The Grand Finale, The Wrong Treasure, The Blacksmith's Challenge, A Thorny Situation, Battle of the Bands, The Last Firework, Last Line of Defense and The Perfect Shot. Each has its own modifier, which is removed when the Challenge ends.
+The Challenge list is now sorted Easy, Medium, Hard, then Insane, and alphabetically within each rating. Existing Challenge records are kept.
+Added a shared Music Player in the Main Menu, Match Prep and Pause Menu. It has playback progress and seeking, previous and next, shuffle, repeat modes, volume, a queue, a track library, local audio import, and multiple playlists that you can edit and reorder. Playback carries across menus without restarting.
+Fireworks Guy can now be armed with Attack 1 and placed by bouncing into a real outer wall, without requiring Auto move.
+Short key, mouse and touch taps are no longer lost between animation frames. Choosing a Keyboard profile is no longer overwritten when devices combine automatically.
+Fixed battles that could freeze instead of showing the match result after a Guy was defeated.
+Fixed Guys that kept Dummy Guy's zero speed after being switched from Dummy Guy.
+Guys using Basic Movement no longer start a match moving straight up or down.
+The Perfect Shot gives Camera Guy 900 HP against Drunk Guy's 500 HP, with a 60-second limit.
+Added Guy Fights accounts. Sign up with a username and password, or with GitHub. Cloud Sync in Settings → Saves keeps your settings, Challenge records and saved setups in your account, with conflict checks and five backups. Signed-in players can also save mods to an account library and choose to attach their username or email to feedback.
+No emails are sent: a forgotten password is reset with one of the recovery codes you get when signing up, or by signing in with a linked GitHub account.
+Your existing saves, settings, Challenge records and mods are kept. You can still play without an account.
+0.6.0 — Guy Pack and Multiplayer Update
+Added Shotgun Guy, Blacksmith Guy, Detective Guy, Megaphone Guy and Bowling Guy, with cleaned sprites, sounds, player controls and .guy export support.
+Reworked their attacks: rotating shotgun and recoil with a 2.2-second delay and 3.2-second reload; accelerating sword forging; one wall-anchored tape; instant 66.7% retaliation; aimed bowling charges with streaks and a 2.2-second cooldown.
+Retuned all five in Balanced Mode, including health, movement, damage, shotgun falloff, sword reach and forging limits. Classic rules and match overrides remain supported.
+Fixed Boxing Guy losing valid punch targets after dodges, sleep or target changes. Detective Guy no longer anchors tape near corners or completes short spans.
+No Guy is controlled by default. Keyboard and mouse combine into one player. Disconnected players can still use their controllers in menus, with explicit join and optional automatic joining.
+Match Prep stays shared until a menu opens. Other players see scaled live prep copies in halves, thirds or quarters; closing all menus restores the shared screen. Independent navigation and settings permissions remain available.
+Start appears first. Added Game Modes for Normal and % fights. Match Prep fits without page scrolling; unused lineup slots hide Choose a Guy. Customize opens Guys; Edit, Y, E and hold retain per-match customization.
+Controller notices fade after three seconds without stealing focus. Smaller player ability guides use each player's button icons and left or right corner.
+Holding X / Square speeds up spectator fights only and restores speed on release. Player-controlled fights cannot speed up. Pause, focus loss and disconnect clear held speed.
+Updated all 14 translations, native media, offline asset wrappers, export mirrors and cache versions. Updated the game version to 0.6.0.
+0.5.1 - Small Multiplayer Improvement Update
+Added automatic local multiplayer for up to four players using controllers, touch, keyboard and mouse. Players can join, disconnect or rejoin independently; a third or fourth player adds a team without replacing the selected Guys.
+Added Split menus, First player only and Shared menus modes. Split panes keep each player's navigation, scrolling, popups and Guy customization drafts separate, with individual settings permissions and independent menu access.
+Reworked Control Settings into Players, Teams and Participation, and Menu access. Match Prep now has per-Guy Edit controls; Guy spawn positions moved to Match Settings → Area, and Guys / Teams was removed from Match Settings.
+Added per-lineup-slot Guy customization for skins, alternate versions, HP, attack, size, movement speed and cooldowns. Choices are independent for each copy of a Guy; closing without applying discards match edits.
+Added support for up to 32 package-defined Guy versions, including alternate stats, movement, sprites, attacks and scripted behavior, plus a trusted version registration and selection API. No alternate built-in versions are included.
+Added Family Traditions (Medium): Boxing Guy starts with 500 HP, while Business Guy is 150% size and throws suitcases and papers at normal speed. Includes a starting-position preview.
+Retuned Balanced Mode for all 24 built-in playable Guys, including attack budgets and special-ability limits. Classic values and explicit Match Settings overrides are unchanged.
+Fixed ordinary controller navigation opening split setup panels unexpectedly. Added clear player disconnect/rejoin controls, improved automatic device joining, and kept connected-player controls available while other players use their own setup menus.
+Improved controller menu responsiveness by refreshing menu state only when it changes, avoiding repeated work after switching to mouse input, and reusing device-list and guide-icon state. The controller cursor now moves in a composited layer.
+Fixed editing after a finished fight so the full lineup, including defeated Guys, returns to Match Prep. HP, damage, size and other edits no longer leave fighters missing.
+Improved controller and mouse/keyboard availability: Play, Replay, Back, Close and settings tabs remain usable without a controller, and disconnecting or disabling one restores standard buttons immediately. Updated Match Prep spacing, None labels, button guides and winner-screen controls.
+Added local multiplayer, Guy version and Balanced Mode documentation, and translated new multiplayer, challenge, controller and customization text into all 14 supported languages.
+0.5.0 — Challenges Update + Guy Pack #3 + Better Controller Support
+Added Blind Guy, Necromancer Guy, Priest Guy and Chess Guy, with cleaned, enlarged sprites, projectiles, animations and Classic/Balanced stats.
+Blind Guy only reacts to touching opponents, with a shorter cane swing and fading alert. Necromancer Guy summons animated, damageable skeletons at arena edges every 1.5 seconds.
+Priest Guy raises his arms one second before instant lightning, without a warning circle. Chess pieces can leave the arena; knights fly straight for one Guy width, then spiral clockwise.
+Replaced Chess Guy’s thinking, casting and victory poses with the supplied cleaned, trimmed sprites. Older saves receive the new built-in defaults.
+Added pitch-varied Chef knife throws, Business suitcase, Chess piece, Dealer shuffle and Tennis return sounds. Improved Cool Guy’s guitar and used reference explosion and wall-bounce sounds.
+Catching Cool Guy’s glasses creates an explosion behind him at 1.2× his size, dealing 65 damage and pushing nearby enemies. HP meters now follow each Guy’s head.
+Added “Expect bugs!” to the title screen.
+Added three- and four-team battles, separate team settings, relay or simultaneous participation, and up to ten Guys per team. Extra teams start in a triangle or corners.
+Reorganized Guys / Teams with compact Teams and Participation controls, aligned panels, sideways scrolling or all-team display, and individual Guy/team reset buttons.
+Added a Challenges browser with difficulty icons, rule changes, descriptions, battle previews and a note about more challenges coming next update.
+Added Abusive Relationship (Easy): Woman Guy versus Drunk Guy, both with 5000 HP. Woman Guy deals 200 damage and uses drunk movement; player-controlled drunk movement is harder to steer.
+Challenges open locked Match Prep and can customize every match rule, Guys, projectiles, zones, controls and objectives. Leaving restores the normal setup.
+Challenge results show time and damage taken/dealt. Records save wins, best time, the fastest 20 runs and last winning time. Loading and replay are faster.
+Added a Pause menu with Resume, Reset, Quit to Match Prep and Quit to Title. Reset immediately restarts fights and challenges. Escape, P and controller Start open Pause.
+Pause sits at the top right. A minimal view shows tiny italic “Paused”; the next input reopens the menu. Settings retain the Old battle UI and configurable button positions.
+Added controller-friendly custom lists, color pickers, confirmations and numeric entry, with an Old menu UI option. Confirm opens lists and commits choices; directions move the selection.
+Improved controller focus, inverted selection colors, automatic scrolling, shoulder-button section switching and challenge list/details navigation. Close guides respect remapped controls.
+Added matching, sharp Xbox, PlayStation and Nintendo button icons, theme-based styles, custom theme icons, transparent guides and optional stacked guides.
+Added saved automatic/stacked menu layouts, wider responsive menus, stretching cards and cleaner Controls. Sliders accelerate while held; X / Square / Y opens a numeric keypad.
+Choose a Guy supports controllers, places None and Random first and excludes Dummy Guy from Random.
+Added Master Volume and startup music preloading. Menu music attempts to start when loading finishes, respects saved mute settings, and retries when browser audio becomes available.
+Renamed Game Mode to Game Balance Modes, cleared overlapping guides and challenge banners, and preserved normal match settings and older saves.
+Translated Guy names, menus, help, challenge text and these release notes across all 14 supported languages, including “Gość” in Polish.
+0.4.1 — Music and Combat Fixes
+Fixed main menu music not playing in basic themes.
+Fixed long names and category text overflowing the Choose a Guy menu.
+Added a shared library of up to 20 custom music tracks, with separate menu and fight selections and track removal.
+Fixed fight music staying on the previous theme’s track when the new theme has no custom fight music.
+Fixed Boxing Guy’s dodge directions while controlled and stopped automatic dodges during player control.
+Nerfed Gravity Guy in Balanced: 1000 HP, 175–350 throw damage, and an 8–12 second grab cooldown. The ability indicator now shows the cooldown.
+Enabled optional defensive counterplay in Classic, off by default. Classic and Balanced each save their own setting.
+Clear Loser now requires a 1v1 match between Boxing Guy and Gravity Guy in Classic Mode. Updated its achievement description.
+0.4.0 - Guy Pack #2 + QOL Update
+Fixed invisible Guys on static hosts by using image-policy-compatible sprite sources. Packaged skins and theme pictures use the same image loading path.
+Split build with separate code, styles and named media folders. Open game.html directly without Python, a server or extra downloads, or upload the same files to Neocities.
+Added mods and themes folders, optional folder saving and validated folder imports. Online mods and themes remain in browser storage without requiring local downloads.
+Added Guy with No Name, Sentient Guy, Traffic Conductor Guy, Ghost Guy, Football Guy, Exploding Guy and Dummy Guy, using cleaned-up sprites and sound effects.
+Guy with No Name fires continuously at enemies beside him, then waits four seconds after stopping. Sentient Guy uses faster, less-perfect aim and a finger gun behind his body.
+Traffic Conductor Guy chooses between two larger, blurred car lanes. Ghost Guy moves naturally with fading transparency. Football Guy winds up for 1.2 seconds before charging, then waits two seconds.
+Exploding Guy moves before his fuse expires; explosions and scorch marks stay at his position. Winner focus can follow the explosion, including draws. Dummy Guy has infinite health and visible damage indicators.
+Renamed AI to Computer and improved movement, path planning, attack timing and dodging. Per-Guy Basic, Computer, Player and Advanced settings now sit inside the left and right Guy boxes.
+Expanded keyboard-only, mouse-only, combined, controller and touch inputs, with controller layouts, remappable attacks and specials, Auto Aim and Auto Move. Player ability panels show current bindings and cooldowns.
+Added categorized Guy selection, spawn presets and precise coordinate or visual placement. Zones can be resized from their corners, have a persistent list and start with labels off.
+Pushing follows the match default: on with no player-controlled Guys and off when players are present. Advanced settings can override it or restore the default.
+Retuned Balanced health, speed, damage, healing and defensive counterplay. Gravity throws work across the arena and weaken with distance. Balanced is recommended for player control; Classic is labeled for series-style simulations.
+Fixed Time Traveler Guy’s future partner appearing as a separate fighter, adjusted spawn delays and exits, restricted watch poses to teleporting and corrected outlines. Ping Pong balls pass through other Guys; battles can run at 2× speed.
+Added unlocked-theme styling, animation, logos and soundtracks, with improved action recovery and defensive abilities for unlocked characters. Updated controller navigation, progress-gated settings, localization and credits.
+Simplified the optional FPS counter, improved performance and restored prior HP-number colors outside the themed battle presentation. Existing Changelog history is preserved.
+0.3.1 — Balanced Counterplay Patch
+Fixed movement recovery after special actions and prevented invalid targets from locking movement.
+Removed two achievements.
+Mod downloads use the hosting mirror with a trusted Mod Portal fallback, including local HTML files. Incompatible mods can be downloaded and exported, but cannot be enabled.
+If browser storage is unavailable, downloaded mods work for the session and can be exported as JSON.
+Added Defensive counterplay in Settings → Game, enabled by default in Balanced. Tennis Guy reflects melee hits; Gravity Guy lifts opponents and throws them into walls. Controlled Guys require Attack.
+Balanced no longer gives passive Guys a generic contact attack. Retuned health, attack damage, multi-hit budgets, healing, stun and defensive recovery; Gravity returns captured projectiles. Classic keeps its original combat rules.
+Fixed Time Traveler Guy’s future partner appearing as a separate fighter instead of replacing him. Temporary partners do not change saved lineups or enable team outlines.
+Ping Pong’s ball now passes through opponents while dealing damage, instead of bouncing off them.
+Added a Speed Up (2×) toggle next to Pause. It speeds up the whole match and resets to normal for a new match.
+In Balanced, Gravity Guy can grab an opponent anywhere in the arena every 5–10 seconds. Throws deal less damage at greater distances.
+Corrected Series Release order. Reordering with the arrows automatically selects Custom Order.
+0.3 — Biggest Update Yet
+New Guys and abilities
+Ability values below use Classic defaults at 1× speed; Balanced adjusts them.
+Time Traveler Guy: Hurls a clock every 3 seconds at 1.2× his own speed for 88 damage. An injured future partner appears beside him after 5–8 seconds of fighting. The original leaves 6–12 seconds later while another Time Traveler remains. The last Time Traveler waits 6–12 seconds alone and leaves only at 25% HP or lower. At most two Time Travelers can be active per team. Temporary partners do not change Match Prep lineups or enable team outlines. He checks his watch only when time traveling.
+Ping Pong Guy: A rally specialist with a persistent orange ball. The ball starts in a random direction at 620 px/s, bounces off arena walls and passes through opponents for 50 damage, and Ping Pong Guy returns it in the exact opposite direction at 720 px/s for 1 second before it settles back to normal speed.
+Game modes
+Added Settings → Game and a Classic/Balanced choice immediately after the first-time Menu Music popup. The choice is remembered and can be changed before battle.
+Classic uses the original values. Balanced uses a shared movement speed, health adjusted for special abilities, and damage adjusted for attack frequency, volleys and repeated hits. Both modes support HP and % matches.
+In Balanced, defensive Guys without an attack can strike nearby enemies. Poker hands and borrowed attacks have bounded damage, and support healing is reduced. Match Settings overrides still take priority, so use character defaults for balanced fights.
+Reset the match to change modes. Arena size, teams and player skill still affect matchups.
+Menus, controls and mod tools
+Guypedia is now Guys. Match Prep has portrait pickers, release/series/alphabetical/custom ordering, hidden Guys and a resettable saved Guy List.
+Create, import and manual/template tools moved to Settings → Advanced. Custom Guys work without Test Mode; built-in editing still requires it.
+Modded Guys can define a saved Settings menu with checkbox, number, range, select and text controls. Added editor/schema validation and ctx.settings access for scripts.
+The Mods browser now has Uploaded Mods, Downloaded & Enabled and Mod Portal tabs, search, clearer install states and a step-by-step Mod API v1 guide.
+Added a rebindable Back to Main Menu shortcut, default Backspace, with controller Back support. Controlled Guys attack only while the primary attack input is pressed.
+Saves and achievements
+Added achievements with saved progress, unlock dates and progress bars for match, team, terrain and Boxing Guy milestones.
+Added Settings → Saves, progress JSON import/export and GitHub-linked Mod Portal cloud sync, with upload/download choices, revision conflict checks and disconnect controls.
+Saves retain achievements, Guy ordering/visibility, per-Guy Settings and mode choice. Portable/cloud backups include settings and match setup, excluding live battle HP and uploaded/custom media packages.
+Cloud sync opens a small Mod Portal window and relays save data through your signed-in GitHub-linked portal account. This avoids Neocities' cross-site network restrictions. Guy Fights never receives your GitHub OAuth token.
+If the browser blocks the sync window, allow pop-ups for Guy Fights and try again. Disconnect only forgets the connection on this browser; your cloud save remains in the Mod Portal.
+Graphics, camera and performance
+Added an optional simple FPS counter in Graphics: actual rendered FPS during fights, a paused marker, and automatic hiding on the title screen.
+Fixed low-resolution rendering overhead by caching scaled sprites and avoiding repeated canvas resets, huge asset-string comparisons and unchanged style writes.
+Time Traveler reuses decoded sprites, Blob URLs and decoded sounds. Health-label measurements and sprite poses/filters are cached; empty effects layers and unchanged terrain skip repainting. Simulation timing stays fixed.
+Smoothed camera tracking and zoom with fractional transforms to reduce jitter. Standardized the shared body frame to 126.4 × 162.4, preserved sprite proportions and exposed Guy Size directly in Match Settings.
+Translations and documentation
+Expanded all 13 non-English translations across menus, loading, battle messages, Guy descriptions, achievements, help, errors, credits and release notes. Improved language switching, text caching and Arabic layout.
+Updated the Guy creation guide, downloadable localized guides, Mod API manual, editor examples and export rules. Code identifiers, JSON values and runnable examples remain unchanged across languages.
+Version and offline release
+Game labels, page titles, downloads and progress-save metadata now report 0.3. Mod compatibility uses 0.3.0; manifests limited to 0.2.x need an updated compatibility range.
+The offline release is packaged as a smaller ZIP containing the complete standalone HTML and embedded game assets. Extract the HTML before opening it.
+0.2.4 — Mod Browser hotfix
+Fetch registry JSON from the same-origin /mods/ mirror for hosting CSP compatibility.
+Strict HTTPS manifest validation and offline installed mods remain supported.
+0.2.3 — Mod Runtime v1
+Added a JSON-only Mods browser, local installation, enabled order, and offline installed mods.
+Fresh game definitions prevent stacked changes; unsupported operations are rejected.
+Guy stats, selected terrain and bottle projectile properties, and editable round-duration defaults are supported.
+0.2.2 - Hotfix #4
+Shield zone: added a projectile-blocking zone that Guys can move through normally.
+Mud: now applies five times Water’s slowing strength.
+Gravity Guy: orbiting projectiles still avoid random self-hits, but a wall can now force an orbiting projectile into Gravity Guy and damage him normally.
+Languages: Settings descriptions, Match Settings descriptions and built-in Guy names now translate across all supported languages.
+0.2.1 - Hotfix #3 + Languages Update
+Languages: added a Language selector in Settings with English, Spanish, French, German, Polish, Italian, Portuguese, Dutch, Ukrainian, Russian, Turkish, Japanese, Simplified Chinese and Arabic. The first visit follows a supported browser language, with English as the fallback. The selected language is saved when autosave is enabled.
+Translated interface: menus, battle messages and built-in Guy summaries switch languages without reloading or downloading translations. Arabic menus support right-to-left text. Guy names, custom content and code retain their original text. Long help, release notes and technical documentation remain in English; translated summaries include an expandable full English description.
+Drunk Guy: enlarged thrown bottles to match the visible bottle in his sprite, accounting for the projectile image’s transparent padding.
+Chef Guy: fixed battle rendering to show his upper-body crop rather than the full original image. His Guys preview and lower-resolution rendering use the same crop, with floating machetes and custom skins retained.
+Magician Guy: enlarged rabbit projectiles. Borrowed attacks keep their source projectile sizes.
+Woman Guy: corrected throw-sound randomization to range from normal pitch (1×) to high pitch (2×), instead of starting at 1.4×. Attack audio settings and exported/imported pitch configuration still apply.
+Saved games and documentation: upgrade prior built-in bottle, rabbit and sound-pitch defaults while preserving modded Guys and independently changed values. Updated the version label, standalone download filename and custom-Guy manual for 0.2.1.
+0.2 - Guy Pack Update
+Tennis Guy: added projectile parries that send attacks back toward their shooter while keeping their damage and hit effects. His recovery pose lasts 2.2 seconds, followed by a short readying delay. His racket stays outside the body hitbox.
+Boxing Guy: added a 90-damage opening punch and a close-range flurry dealing 45 damage every 0.2 seconds. He faces his opponent automatically and can dodge downward attacks coming from above. The flurry arm sits behind his body with motion blur, and landed punches use the supplied hit sound.
+Magician Guy: added random projectiles borrowed from other non-Test Guys, with a 77-damage rabbit on every third or fourth throw. Borrowed attacks produce shrinking yellow stars. After each shot he holds his shooting pose for 0.2 seconds, returns to his normal pose for 0.3 seconds, then disappears in smoke for 0.5 seconds and teleports as far from his enemies as valid arena space allows.
+Gravity Guy: added a passive gravitational field that pulls incoming enemy projectiles into a compact orbit. Captured shots can hurt any Guy, including their original shooter. Captured projectiles now remain in orbit instead of pulling inward after five seconds, and trapped shots no longer randomly collide with Gravity Guy. Walls still block their path.
+Projectile size: enlarged projectiles by 25%, including custom scripted shots, Dealer cards and Business Guy’s paper fragments. Visual size and collision radius increase together; projectile speeds stay the same.
+Guy sizing and animation: standardized Guy body sizes and hitboxes using Drunk Guy as the reference, with pose layouts that preserve sprite proportions. Added visual interpolation for Guy and projectile movement while physics continues at a fixed update rate.
+Controller navigation: shoulder buttons switch setting categories; triggers open Match Settings or Settings. The left stick moves the cursor, the right stick scrolls, and the D-pad navigates visible controls. Start pauses or resumes a fight, and Select resets it. Improved focus handling removes stale selection highlights.
+Input mapping: added configurable keyboard movement and action layouts, mouse buttons, and controller buttons and sticks in Controls settings, with options to restore defaults.
+Cooldown options: added a per-Guy option to disable attack cooldowns, including for player-controlled Guys. Ability sequences such as Magician Guy’s casting and teleporting still complete normally.
+Fixes: corrected Boxing Guy’s facing, Magician Guy’s movement after teleporting and smoke visibility, and attacks becoming stuck when enemies temporarily disappear. Built-in shooters retain ready attacks and unfinished volleys or card hands until a target returns. Fixed the result-close button remaining after a reset and removed the AI warning when selecting Normal with AI off.
+Guys and custom Guys: added descriptions, sprites, sounds and portable .pak export/import support for the new Guys. Updated the manual with their built-in behaviors, timing, projectile interactions and configuration fields.
+0.1.2 - Hotfix #2
+Cache fix: corrected the game’s own security policy to allow its same-origin cache worker and game download requests. Hosting and browser security policies still apply.
+Cache fallback: when service-worker caching is blocked or unavailable, the button now downloads the game assets through normal browser HTTP caching. It also falls back if another worker owns the folder or managed cache storage fails.
+Accurate status: the cache message now identifies which mode was used, reports servers that forbid HTTP storage, and explains that normal-cache reuse depends on the browser and server. This fallback does not provide offline website loading or background update checks; Download Game HTML remains available for a standalone offline copy.
+Cache clearing: renamed the button to Clear Managed Game Cache and clarified that it only clears the game’s managed storage. Normal HTTP cache is cleared through browser settings; saved settings and custom content are kept.
+Documentation: updated the Game Assets help, custom-Guy manual and template guide to explain the two cache modes and their limits.
+0.1.1 - Hotfix
+Hit effects: added separate switches for hit particles and floating damage/healing numbers. A defeated Guy’s combat effects now disappear, and remaining particles keep fading during winner focus and the timer-end slowdown.
+Version label: the Beta label now includes the game version. Added options to hide it or place it in any screen corner.
+Autosave: added an option to turn autosave off. Existing saves stay available while autosave is disabled; changes to settings, custom Guys, skins, themes and uploaded media are saved again when it is enabled.
+Browser cache: Download All Game Assets can now cache the hosted game and its embedded assets for faster return visits and offline loading after caching completes. Added cache clearing and background update checks. Requires HTTPS, browser support and the companion cache file; the browser may clear cached data.
+HTML download: added a separate Download Game HTML button for a standalone copy containing the built-in sprites, sounds, music, fonts and styles. Browser saves and uploaded custom content are separate.
+Battle buttons: Pause / Resume and Reset now sit at the bottom-left and bottom-right corners by default. They remain accessible by hovering or keyboard/controller focus when UI is hidden; touch devices show them faintly.
+Button positions: added a separate position editor with corner and edge presets, draggable preview buttons and percentage coordinates. Positions resize with the screen and are included in autosave.
+Match results: added an attached × button to close the win message without resetting the match or cancelling winner focus.
+Woman Guy: added the provided throw sound, played once per projectile at a random high pitch. It follows Attack sound settings and is included in her .pak export, with its pitch range preserved on import.
+Chef Guy: corrected his Guys preview to use the same sprite crop and floating machete overlays as in battle, while retaining custom skin support.
+Title screen: moved the fan-project message to the bottom and changed it to “This isn't official, only a fan project.”
+Help and documentation: revised affected menu explanations, the custom-Guy manual and the template package’s guide to match the current controls, saving, caching, downloads and audio behavior.
+0.1 - Beta Release
+First public build made.
+A playable fan version of spenntf2’s Guy Fights TikTok series. Alongside the series-inspired Guys and their attacks, you can choose and customize the fights yourself:
+Match setup: choose your Guys, adjust match speed, and override each Guy’s size, health, attack and speed. Set up equal or uneven teams of up to ten Guys per side, with relay replacements or everyone fighting at once.
+Match rules: choose HP or percentage health, set a timer, and configure Sudden Death. Percentage matches use a timer and the lower average percentage among active team members wins; tied percentages can trigger Sudden Death.
+Custom arenas: change arena dimensions, colors, outline thickness and images. Add water, lava, mud, ice, poison, healing zones, speed boosts, wind, shields and walls.
+Player controls: control existing Guys with keyboard and mouse, controllers or virtual touch controls. Assign controls to individuals or share them across a team. Optional AI difficulties are experimental; Normal keeps each Guy’s usual automatic behavior.
+Camera and interface: choose Dynamic or Static cameras, adjust zoom and winner focus, customize timers and matchup text, hide the UI, and choose where attack cooldown indicators appear.
+Guys and custom content: read Guy descriptions and stats, switch skins, create Guys in the editor, import or export .pak files, and inspect their code. A manual and template package support custom attacks, movement, scripts and assets.
+Visual and performance settings: choose simple or detailed themes, import custom themes, use colorblind filters, and adjust lighting, shadows, particles, screen shake, render resolution, texture filtering and frame rate.
+Audio: menu music, custom menu and fight tracks, volume controls, hit and attack sounds, timer countdown, the round-end bell and a customizable Sudden Death sound.
+Saved setup: browser autosave keeps preferences, lineups, per-Guy overrides, arena contents and uploaded media. Custom Guys, skins and themes are saved too.
+Testing tools: Test Mode exposes Test Guys and built-in Guy editing. Debug Mode displays hitboxes, movement directions and other technical information.
+Upcoming updates will focus more on adding Guys from the original series.

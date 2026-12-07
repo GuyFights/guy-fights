@@ -1,0 +1,9 @@
+{
+ "guy": "Tired Guy",
+ "profile": {
+  "role": "shooter",
+  "style": "zone",
+  "range": 4.0,
+  "threat": "line"
+ }
+}

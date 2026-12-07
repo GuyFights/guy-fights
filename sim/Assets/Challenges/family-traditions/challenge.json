@@ -1,0 +1,115 @@
+{
+ "format": "guy-fights.challenge-data",
+ "formatVersion": 1,
+ "id": "family-traditions",
+ "name": "Family Traditions",
+ "difficulty": "Medium",
+ "rating": 3,
+ "quickWin": 6,
+ "left": "Boxing Guy",
+ "right": "Business Guy",
+ "rule": "family",
+ "modifier": "",
+ "summary": "Half your health, against a Business Guy half again as big.",
+ "limit": 0,
+ "tuning": {
+  "heroHp": 500,
+  "foeSize": 150,
+  "foePower": 1.1,
+  "foeHp": 1100,
+  "foeAi": 2
+ },
+ "tiers": {
+  "easy": {
+   "foePower": 0.95,
+   "foeHp": 950,
+   "foeAi": 1
+  },
+  "normal": {},
+  "hard": {
+   "foePower": 1.25,
+   "foeHp": 1300,
+   "foeAi": 3
+  },
+  "expert": {
+   "foePower": 1.55,
+   "foeHp": 1600,
+   "foeAi": 4
+  }
+ },
+ "description": "My dad keeps telling me that I can't fight and that taking up boxing is already a guaranteed failure, so I'm going to prove to him in a fight that I can fight well!",
+ "objectives": [
+  "Defeat Business Guy as Boxing Guy."
+ ],
+ "changes": [
+  "Boxing Guy has 500 HP instead of 1000.",
+  "Business Guy is 150% in size instead of 100%.",
+  "Business Guy\u2019s projectiles keep their normal speed despite his larger size."
+ ],
+ "area": {
+  "format": "guy-fights.area-layout",
+  "formatVersion": 1,
+  "name": "The Boxing Gym",
+  "width": 22,
+  "height": 20,
+  "windDegrees": 0,
+  "tiles": [
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......##......##......",
+   "......##......##......",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................"
+  ],
+  "zones": [
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................"
+  ],
+  "spawns": [
+   {
+    "x": 2,
+    "y": 7,
+    "team": 0,
+    "slot": 0
+   },
+   {
+    "x": 19,
+    "y": 7,
+    "team": 1,
+    "slot": 0
+   }
+  ]
+ }
+}

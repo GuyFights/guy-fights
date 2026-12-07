@@ -1,0 +1,66 @@
+{
+ "formatVersion": 1,
+ "note": "What the Fight Computer knows about each Guy. Numbers such as projectile speed, damage and cooldown come from the Guy's own definition; this file only says how a Guy fights. Names of the difficulty levels can be changed here.",
+ "levels": [
+  {
+   "name": "Easy",
+   "reaction": 0.55,
+   "aimError": 0.34,
+   "lead": 0.15,
+   "knowledge": 0.2,
+   "horizon": 0.3,
+   "dodge": 0.15,
+   "replan": 0.6,
+   "retreat": 0.12,
+   "nerve": 0.55,
+   "plan": 0.3,
+   "focus": 0.0,
+   "zones": 0
+  },
+  {
+   "name": "Normal",
+   "reaction": 0.36,
+   "aimError": 0.16,
+   "lead": 0.55,
+   "knowledge": 0.55,
+   "horizon": 0.5,
+   "dodge": 0.5,
+   "replan": 0.38,
+   "retreat": 0.25,
+   "nerve": 0.8,
+   "plan": 0.6,
+   "focus": 0.5,
+   "zones": 1
+  },
+  {
+   "name": "Hard",
+   "reaction": 0.22,
+   "aimError": 0.07,
+   "lead": 0.85,
+   "knowledge": 0.85,
+   "horizon": 0.8,
+   "dodge": 0.8,
+   "replan": 0.24,
+   "retreat": 0.3,
+   "nerve": 0.95,
+   "plan": 0.85,
+   "focus": 0.85,
+   "zones": 2
+  },
+  {
+   "name": "Expert",
+   "reaction": 0.15,
+   "aimError": 0.025,
+   "lead": 1.0,
+   "knowledge": 1.0,
+   "horizon": 1.1,
+   "dodge": 0.95,
+   "replan": 0.15,
+   "retreat": 0.33,
+   "nerve": 1.0,
+   "plan": 1.0,
+   "focus": 1.0,
+   "zones": 2
+  }
+ ]
+}

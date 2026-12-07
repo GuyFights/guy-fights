@@ -1,0 +1,18 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 10,
+ "name": "Chef Guy",
+ "enum": "Chef",
+ "folder": "ChefGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ],
+  "Projectiles": [
+   "machete.png"
+  ]
+ },
+ "audio": [
+  "knife.wav"
+ ]
+}

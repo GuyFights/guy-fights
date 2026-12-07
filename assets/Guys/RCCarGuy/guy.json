@@ -1,0 +1,17 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 47,
+ "name": "RC Car Guy",
+ "enum": "RCCar",
+ "folder": "RCCarGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ],
+  "Projectiles": [
+   "car-blue.png",
+   "car-red.png"
+  ]
+ },
+ "audio": []
+}

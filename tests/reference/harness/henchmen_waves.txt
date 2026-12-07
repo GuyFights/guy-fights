@@ -1,0 +1,40 @@
+guy	Drunk Guy	wave 5	kills 36	time 90	stalls 0	stuck 0
+guy	Angry Guy	wave 5	kills 36	time 90	stalls 0	stuck 0
+guy	Tired Guy	wave 5	kills 36	time 90	stalls 0	stuck 0
+guy	Business Guy	wave 4	kills 25	time 68	stalls 0	stuck 0
+guy	Badass Cool Guy	wave 5	kills 36	time 90	stalls 0	stuck 0
+guy	Chef Guy	wave 2	kills 9	time 32	stalls 0	stuck 0
+guy	Woman Guy	wave 3	kills 12	time 36	stalls 0	stuck 0
+guy	Tennis Guy	wave 5	kills 36	time 90	stalls 0	stuck 0
+guy	Boxing Guy	wave 3	kills 15	time 42	stalls 0	stuck 0
+guy	Magician Guy	wave 3	kills 14	time 43	stalls 0	stuck 0
+guy	Gravity Guy	wave 1	kills 1	time 13	stalls 0	stuck 0
+guy	Dealer Guy	wave 3	kills 14	time 40	stalls 0	stuck 0
+guy	Ping Pong Guy	wave 1	kills 4	time 28	stalls 0	stuck 0
+guy	Time Traveler Guy	wave 2	kills 9	time 31	stalls 0	stuck 0
+guy	Guy with No Name	wave 2	kills 7	time 34	stalls 0	stuck 0
+guy	Sentient Guy	wave 3	kills 15	time 42	stalls 0	stuck 0
+guy	Traffic Conductor Guy	wave 2	kills 9	time 27	stalls 0	stuck 0
+guy	Ghost Guy	wave 3	kills 16	time 44	stalls 0	stuck 0
+guy	Football Guy	wave 2	kills 8	time 31	stalls 0	stuck 0
+guy	Exploding Guy	wave 2	kills 4	time 19	stalls 0	stuck 0
+guy	Blind Guy	wave 3	kills 16	time 46	stalls 0	stuck 0
+guy	Necromancer Guy	wave 3	kills 14	time 41	stalls 0	stuck 0
+guy	Priest Guy	wave 1	kills 1	time 19	stalls 0	stuck 0
+guy	Chess Guy	wave 4	kills 23	time 63	stalls 0	stuck 0
+guy	Shotgun Guy	wave 1	kills 2	time 23	stalls 0	stuck 0
+guy	Blacksmith Guy	wave 3	kills 13	time 41	stalls 0	stuck 0
+guy	Detective Guy	wave 2	kills 8	time 28	stalls 0	stuck 0
+guy	Megaphone Guy	wave 3	kills 18	time 51	stalls 0	stuck 0
+guy	Bowling Guy	wave 1	kills 0	time 18	stalls 0	stuck 0
+guy	Knight Guy	wave 3	kills 13	time 38	stalls 0	stuck 0
+guy	Fireworks Guy	wave 1	kills 0	time 14	stalls 0	stuck 0
+guy	Guitar Guy	wave 3	kills 14	time 40	stalls 0	stuck 0
+guy	Camera Guy	wave 3	kills 13	time 45	stalls 0	stuck 0
+guy	Pirate Guy	wave 3	kills 12	time 36	stalls 0	stuck 0
+guy	The Guy in Charge	wave 5	kills 32	time 90	stalls 0	stuck 16
+guy	Dr. Guy	wave 5	kills 35	time 90	stalls 0	stuck 0
+guy	RC Car Guy	wave 2	kills 11	time 31	stalls 0	stuck 0
+guy	Weather Guy	wave 2	kills 6	time 25	stalls 0	stuck 0
+guy	Mouse Guy	wave 3	kills 18	time 49	stalls 0	stuck 0
+guy	Jackhammer Guy	wave 2	kills 6	time 26	stalls 0	stuck 0

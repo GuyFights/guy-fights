@@ -1,0 +1,8 @@
+{
+ "format": "guy-fights.challenge",
+ "formatVersion": 1,
+ "id": "battle-of-the-bands",
+ "name": "Battle of the Bands",
+ "order": 8,
+ "file": "challenge.json"
+}

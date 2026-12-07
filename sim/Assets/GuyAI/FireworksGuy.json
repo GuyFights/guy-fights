@@ -1,0 +1,33 @@
+{
+ "guy": "Fireworks Guy",
+ "profile": {
+  "role": "shooter",
+  "style": "zone",
+  "range": 4.0,
+  "threat": "area",
+  "moves": [
+   {
+    "when": [
+     "ready"
+    ],
+    "do": "alignWall"
+   },
+   {
+    "when": [
+     "always"
+    ],
+    "do": "keepRange",
+    "range": 4.0
+   }
+  ],
+  "leadFrom": [
+   "fuseDelay"
+  ],
+  "requires": [
+   "interval",
+   "burstDamage",
+   "burstRadius",
+   "fuseDelay"
+  ]
+ }
+}

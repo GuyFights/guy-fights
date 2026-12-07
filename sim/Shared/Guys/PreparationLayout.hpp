@@ -1,0 +1,12 @@
+#pragma once
+#include "Gameplay/Simulation.hpp"
+namespace gf {
+inline HitRect preparationBody(const Fighter& f){switch(f.guy){
+case Guy::Knight:{const int pose=std::clamp(f.pose,0,2);const HitRect b[]={{-0.007201235933309125,0.088903940886574,1.007201235909609,0.9244950738915},{0.06887894946375978,0.09505430355377026,0.9311210505302402,0.9240659788185},{0.0731056264357719,0.10735502889566279,0.9268943735702282,0.9232077886800001}};return {f.position.x-126.4/2+b[pose].left*126.4,f.position.y-162.4/2+b[pose].top*162.4,f.position.x-126.4/2+b[pose].right*126.4,f.position.y-162.4/2+b[pose].bottom*162.4};}
+case Guy::Fireworks:{const int pose=std::clamp(f.pose,0,0);const HitRect b[]={{0.0013475369462527254,0.07745073891440846,0.9986524630546272,0.9113177339883002}};return {f.position.x-162.4/2+b[pose].left*162.4,f.position.y-162.4/2+b[pose].top*162.4,f.position.x-162.4/2+b[pose].right*162.4,f.position.y-162.4/2+b[pose].bottom*162.4};}
+case Guy::Guitar:{const int pose=std::clamp(f.pose,0,0);const HitRect b[]={{-0.22571461907560475,-0.09428571418271414,1.225714619355605,1.1200000001030002}};return {f.position.x-126.4/2+b[pose].left*126.4,f.position.y-162.4/2+b[pose].top*162.4,f.position.x-126.4/2+b[pose].right*126.4,f.position.y-162.4/2+b[pose].bottom*162.4};}
+case Guy::Camera:{const int pose=std::clamp(f.pose,0,1);const HitRect b[]={{-0.018650337004767314,0.15380301964755355,1.0186503370047673,0.9168540080679999},{-0.02813784314568868,0.15842364532426606,1.0281378431932886,0.916551724142}};return {f.position.x-126.4/2+b[pose].left*126.4,f.position.y-162.4/2+b[pose].top*162.4,f.position.x-126.4/2+b[pose].right*126.4,f.position.y-162.4/2+b[pose].bottom*162.4};}
+case Guy::SuspiciousCactus:{const int pose=std::clamp(f.pose,0,0);const HitRect b[]={{0.07621951219512195,0.24602702473017762,0.923780487804878,0.7539729752698223}};return {f.position.x-164/2+b[pose].left*164,f.position.y-164/2+b[pose].top*164,f.position.x-164/2+b[pose].right*164,f.position.y-164/2+b[pose].bottom*164};}
+case Guy::Pirate:{const int pose=std::clamp(f.pose,0,1);const HitRect b[]={{0.058380619812674006,0.09783251231629558,0.941619380179326,0.9401970443359999},{0.05216062854648629,0.04538644470976433,0.9478393714535136,0.9458450823860001}};return {f.position.x-126.4/2+b[pose].left*126.4,f.position.y-162.4/2+b[pose].top*162.4,f.position.x-126.4/2+b[pose].right*126.4,f.position.y-162.4/2+b[pose].bottom*162.4};}
+default:return {f.position.x-81.2,f.position.y-81.2,f.position.x+81.2,f.position.y+81.2};}}
+}

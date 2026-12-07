@@ -1,0 +1,20 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 33,
+ "name": "Megaphone Guy",
+ "enum": "Megaphone",
+ "folder": "MegaphoneGuy",
+ "files": {
+  "Sprites": [
+   "disarmed.png",
+   "idle.png",
+   "shout.png"
+  ],
+  "Equipment": [
+   "horn.png"
+  ]
+ },
+ "audio": [
+  "shout.wav"
+ ]
+}

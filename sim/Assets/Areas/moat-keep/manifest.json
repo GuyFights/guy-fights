@@ -1,0 +1,9 @@
+{
+ "format": "guy-fights.area",
+ "formatVersion": 1,
+ "id": "moat-keep",
+ "name": "Moat Keep",
+ "classic": false,
+ "order": 3,
+ "file": "area.json"
+}

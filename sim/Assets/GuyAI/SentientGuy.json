@@ -1,0 +1,9 @@
+{
+ "guy": "Sentient Guy",
+ "profile": {
+  "role": "shooter",
+  "style": "kite",
+  "range": 5.5,
+  "threat": "line"
+ }
+}

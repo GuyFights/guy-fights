@@ -1,0 +1,9 @@
+{
+ "format": "guy-fights.area",
+ "formatVersion": 1,
+ "id": "twin-rooms",
+ "name": "Twin Rooms",
+ "classic": false,
+ "order": 4,
+ "file": "area.json"
+}

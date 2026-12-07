@@ -1,0 +1,16 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 19,
+ "name": "Guy with No Name",
+ "enum": "GuywithNoName",
+ "folder": "GuyWithNoName",
+ "files": {
+  "Sprites": [
+   "attack.png",
+   "idle.png"
+  ]
+ },
+ "audio": [
+  "revolver-shot.wav"
+ ]
+}

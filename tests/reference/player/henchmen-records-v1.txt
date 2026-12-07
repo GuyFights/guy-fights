@@ -1,0 +1,9 @@
+GuyFightsHenchmen	2
+best	1	0	0
+best	2	7	81.5
+best	3	0	0
+best	4	0	0
+keep	1	0	0
+keep	2	0	0
+keep	3	0	0
+keep	4	0	0

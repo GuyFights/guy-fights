@@ -1,0 +1,8 @@
+{
+ "format": "guy-fights.challenge",
+ "formatVersion": 1,
+ "id": "the-perfect-shot",
+ "name": "The Perfect Shot",
+ "order": 11,
+ "file": "challenge.json"
+}

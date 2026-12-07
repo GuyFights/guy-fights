@@ -1,0 +1,14 @@
+# Text is stored with LF. The simulation sources and reference results are byte-exact copies and are never converted.
+* text=auto eol=lf
+/sim/** -text
+/tests/reference/** -text
+/assets/** -text
+*.wav binary
+*.ogg binary
+*.mp4 binary
+*.ttf binary
+*.otf binary
+*.gfr binary
+*.pak binary
+*.zip binary
+*.png binary

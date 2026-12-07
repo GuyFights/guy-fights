@@ -1,0 +1,6 @@
+#pragma once
+// Generated from Assets/Areas and Assets/Challenges by CMake (CMakeLists.txt). Do not edit. Each entry is the text of manifest.json and of the data file of one folder.
+inline constexpr const char* gfAreaFiles[][2]={
+@GF_AREA_ENTRIES@{nullptr,nullptr}};
+inline constexpr const char* gfChallengeFiles[][2]={
+@GF_CHALLENGE_ENTRIES@{nullptr,nullptr}};

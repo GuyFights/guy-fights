@@ -1,0 +1,9 @@
+{
+ "format": "guy-fights.area",
+ "formatVersion": 1,
+ "id": "duel-strip",
+ "name": "Duel Strip",
+ "classic": false,
+ "order": 6,
+ "file": "area.json"
+}

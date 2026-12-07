@@ -1,0 +1,124 @@
+{
+ "format": "guy-fights.challenge-data",
+ "formatVersion": 1,
+ "id": "last-line-of-defense",
+ "name": "Last Line of Defense",
+ "difficulty": "Hard",
+ "rating": 3,
+ "quickWin": 17,
+ "left": "Knight Guy",
+ "rule": "waves",
+ "modifier": "No Reinforcements",
+ "summary": "Groups of Henchmen, one after another, with no healing between.",
+ "limit": 0,
+ "tuning": {
+  "waves": {
+   "groups": 3,
+   "size": 2,
+   "hp": 300,
+   "damage": 500
+  }
+ },
+ "tiers": {
+  "easy": {
+   "waves": {
+    "groups": 2,
+    "hp": 225,
+    "damage": 400
+   },
+   "foeSpeed": 0.9
+  },
+  "normal": {},
+  "hard": {
+   "waves": {
+    "groups": 4,
+    "hp": 400,
+    "damage": 650
+   },
+   "foeSpeed": 1.14
+  },
+  "expert": {
+   "waves": {
+    "groups": 4,
+    "hp": 425,
+    "damage": 700
+   },
+   "foeSpeed": 1.19
+  }
+ },
+ "description": "I have been left alone to defend the kingdom’s final gate.",
+ "objectives": [
+  "Defeat every scheduled group of Henchmen."
+ ],
+ "changes": [
+  "Three finite groups of two Henchmen; no endless spawning.",
+  "Knight Guy keeps his health, shield and helmet state between groups.",
+  "Each Henchman has 300 HP and deals 500 contact damage. Henchmen move faster than Knight Guy; there is no healing between groups."
+ ],
+ "area": {
+  "format": "guy-fights.area-layout",
+  "formatVersion": 1,
+  "name": "The Gatehouse",
+  "width": 22,
+  "height": 20,
+  "windDegrees": 0,
+  "tiles": [
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "....#####.............",
+   "........#.............",
+   "........#.............",
+   "........#.............",
+   "........#.............",
+   "........#.............",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................"
+  ],
+  "zones": [
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................",
+   "......................"
+  ],
+  "spawns": [
+   {
+    "x": 2,
+    "y": 9,
+    "team": 0,
+    "slot": 0
+   },
+   {
+    "x": 18,
+    "y": 9,
+    "team": 1,
+    "slot": 0
+   }
+  ]
+ }
+}

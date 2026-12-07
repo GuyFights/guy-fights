@@ -1,0 +1,5 @@
+51 Plain Pal hp=1500 damage=25 interval=0 size=0 speed=840 200-260 body=100x120 flags=0011001 [Mods/plain-pal/guy1/Sprites/1-idle.png 1 1 0 0] [Mods/plain-pal/guy1/Sprites/2-walk.png 1 1 0 0]
+52 Pebble Pitcher hp=900 damage=40 interval=1.5 size=30 speed=520 220-260 body=120x140 flags=0001001 interval=1.5 origin.x=0.40000000000000002 origin.y=0.20000000000000001 size=30 speed=520 speedMultiplier=1 [Mods/pebble-pitcher/guy1/Sprites/1-idle.png 1 1 0 0]
+53 Dash Dan hp=900 damage=40 interval=0 size=0 speed=840 220-260 body=120x140 flags=0001001 [Mods/dash-dan/guy1/Sprites/1-idle.png 1 1 0 0]
+54 Pak In Zip hp=700 damage=9 interval=0 size=0 speed=840 217.5-285 body=126.40000000000001x162.40000000000001 flags=0001001 [Mods/portal-pack/guy1/Sprites/1-s.png 1 1 0 0]
+55 Folder Guy hp=650 damage=8 interval=0 size=0 speed=840 217.5-285 body=126.40000000000001x162.40000000000001 flags=0001001 [Mods/portal-pack/guy2/Sprites/1-a.png 1 1 0 0]

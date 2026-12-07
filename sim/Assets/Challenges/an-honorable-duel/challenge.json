@@ -1,0 +1,106 @@
+{
+ "format": "guy-fights.challenge-data",
+ "formatVersion": 1,
+ "id": "an-honorable-duel",
+ "name": "An Honorable Duel",
+ "difficulty": "Medium",
+ "rating": 2,
+ "quickWin": 6,
+ "left": "Pirate Guy",
+ "right": "Knight Guy",
+ "rule": "honor",
+ "modifier": "Code of Honor",
+ "summary": "No pistol: cutlass only, starting face to face.",
+ "limit": 0,
+ "tuning": {
+  "foeHp": 650,
+  "foePower": 0.9,
+  "foeAi": 2
+ },
+ "tiers": {
+  "easy": {
+   "foeHp": 500,
+   "foeAi": 1
+  },
+  "normal": {},
+  "hard": {
+   "foePower": 0.95,
+   "foeHp": 700,
+   "foeAi": 3
+  },
+  "expert": {
+   "foePower": 0.95,
+   "foeHp": 750,
+   "foeAi": 4
+  }
+ },
+ "description": "Knight Guy challenged me to an honorable duel, which apparently means leaving my pistol behind. Bringing a flintlock to a sword fight seemed perfectly reasonable to me, but I will make do with my cutlass.",
+ "objectives": [
+  "Defeat Knight Guy as Pirate Guy."
+ ],
+ "changes": [
+  "Pirate Guy\u2019s flintlock is disabled.",
+  "Both fighters start close together.",
+  "Knight Guy has 650 HP and deals 90% damage."
+ ],
+ "area": {
+  "format": "guy-fights.area-layout",
+  "formatVersion": 1,
+  "name": "The Dueling Ground",
+  "width": 18,
+  "height": 17,
+  "windDegrees": 0,
+  "tiles": [
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "......######......",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "......######......",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   ".................."
+  ],
+  "zones": [
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   ".................."
+  ],
+  "spawns": [
+   {
+    "x": 5,
+    "y": 8,
+    "team": 0,
+    "slot": 0
+   },
+   {
+    "x": 12,
+    "y": 8,
+    "team": 1,
+    "slot": 0
+   }
+  ]
+ }
+}

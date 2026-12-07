@@ -1,0 +1,108 @@
+{
+ "format": "guy-fights.challenge-data",
+ "formatVersion": 1,
+ "id": "abusive-relationship",
+ "name": "Abusive Relationship",
+ "difficulty": "Easy",
+ "rating": 3,
+ "quickWin": 9,
+ "left": "Woman Guy",
+ "right": "Drunk Guy",
+ "rule": "abusive",
+ "modifier": "",
+ "summary": "You hit twice as hard, but walk as if drunk.",
+ "limit": 0,
+ "tuning": {
+  "heroHp": 1000,
+  "heroDamage": 200,
+  "foeHp": 1100,
+  "foePower": 1.1,
+  "foeAi": 2
+ },
+ "tiers": {
+  "easy": {
+   "foePower": 0.9,
+   "foeHp": 900,
+   "foeAi": 1
+  },
+  "normal": {},
+  "hard": {
+   "foePower": 1.15,
+   "foeHp": 1200,
+   "foeAi": 3
+  },
+  "expert": {
+   "foePower": 1.15,
+   "foeHp": 1200,
+   "foeAi": 4
+  }
+ },
+ "description": "I want to show my husband that I'm done with him being drunk! I took vitamin D I found in my medicine cabinet to make myself stronger (somehow, don't ask why), but I also accidentally drank vodka instead of water, so I'm moving a little bit tipsy. I have to watch out!",
+ "objectives": [
+  "Defeat Drunk Guy as Woman Guy."
+ ],
+ "changes": [
+  "Woman Guy deals 200 damage instead of 100.",
+  "Woman Guy has Drunk Guy\u2019s drunk movement."
+ ],
+ "area": {
+  "format": "guy-fights.area-layout",
+  "formatVersion": 1,
+  "name": "The Kitchen",
+  "width": 18,
+  "height": 17,
+  "windDegrees": 0,
+  "tiles": [
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "......#...........",
+   "......#...........",
+   "......#...........",
+   "......#...........",
+   "......#####.......",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   ".................."
+  ],
+  "zones": [
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   "..................",
+   ".................."
+  ],
+  "spawns": [
+   {
+    "x": 2,
+    "y": 7,
+    "team": 0,
+    "slot": 0
+   },
+   {
+    "x": 15,
+    "y": 8,
+    "team": 1,
+    "slot": 0
+   }
+  ]
+ }
+}

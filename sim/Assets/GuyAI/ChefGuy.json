@@ -1,0 +1,10 @@
+{
+ "guy": "Chef Guy",
+ "profile": {
+  "role": "shooter",
+  "style": "kite",
+  "range": 4.0,
+  "threat": "line",
+  "pickup": true
+ }
+}

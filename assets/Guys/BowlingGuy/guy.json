@@ -1,0 +1,32 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 34,
+ "name": "Bowling Guy",
+ "enum": "Bowling",
+ "folder": "BowlingGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ],
+  "Effects": [
+   "score-0.png",
+   "score-1.png",
+   "score-10.png",
+   "score-2.png",
+   "score-3.png",
+   "score-4.png",
+   "score-5.png",
+   "score-6.png",
+   "score-7.png",
+   "score-8.png",
+   "score-9.png"
+  ]
+ },
+ "audio": [
+  "double.wav",
+  "gutter.wav",
+  "row.wav",
+  "strike.wav",
+  "turkey.wav"
+ ]
+}

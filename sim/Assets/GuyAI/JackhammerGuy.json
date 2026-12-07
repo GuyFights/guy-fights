@@ -1,0 +1,11 @@
+{
+ "guy": "Jackhammer Guy",
+ "profile": {
+  "role": "charger",
+  "style": "brawl",
+  "reach": 0.4,
+  "range": 3.0,
+  "threat": "charge",
+  "aboveProof": true
+ }
+}

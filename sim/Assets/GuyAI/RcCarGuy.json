@@ -1,0 +1,10 @@
+{
+ "guy": "RC Car Guy",
+ "profile": {
+  "role": "charger",
+  "style": "zone",
+  "reach": 0.4,
+  "range": 4.0,
+  "threat": "charge"
+ }
+}

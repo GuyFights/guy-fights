@@ -1,0 +1,13 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 15,
+ "name": "Gravity Guy",
+ "enum": "Gravity",
+ "folder": "GravityGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ]
+ },
+ "audio": []
+}

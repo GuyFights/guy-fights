@@ -1,0 +1,18 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 20,
+ "name": "Sentient Guy",
+ "enum": "Sentient",
+ "folder": "SentientGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ],
+  "Equipment": [
+   "arm.png"
+  ]
+ },
+ "audio": [
+  "finger-shot.wav"
+ ]
+}

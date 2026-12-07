@@ -1,0 +1,45 @@
+Level Expert, 820 games, 40 without a winner after 45 s, 2200 stuck events, 0 ticks in harmful zones
+
+| Guy | Wins | Losses | No winner | Win rate |
+|---|---|---|---|---|
+| Priest Guy | 1 | 32 | 7 | 2% |
+| Exploding Guy | 3 | 27 | 10 | 8% |
+| Fireworks Guy | 4 | 36 | 0 | 10% |
+| Ping Pong Guy | 5 | 31 | 4 | 12% |
+| Guy with No Name | 5 | 31 | 4 | 12% |
+| Football Guy | 8 | 31 | 1 | 20% |
+| Chef Guy | 9 | 28 | 3 | 22% |
+| Weather Guy | 9 | 31 | 0 | 22% |
+| Angry Guy | 10 | 27 | 3 | 25% |
+| Shotgun Guy | 10 | 27 | 3 | 25% |
+| Sentient Guy | 13 | 25 | 2 | 32% |
+| Necromancer Guy | 13 | 27 | 0 | 32% |
+| Dealer Guy | 15 | 24 | 1 | 38% |
+| Suspicious Cactus | 15 | 24 | 1 | 38% |
+| Gravity Guy | 16 | 21 | 3 | 40% |
+| Dr. Guy | 16 | 22 | 2 | 40% |
+| Mouse Guy | 17 | 23 | 0 | 42% |
+| Badass Cool Guy | 18 | 21 | 1 | 45% |
+| Traffic Conductor Guy | 18 | 21 | 1 | 45% |
+| Chess Guy | 18 | 21 | 1 | 45% |
+| Business Guy | 19 | 21 | 0 | 48% |
+| Tennis Guy | 19 | 5 | 16 | 48% |
+| Megaphone Guy | 19 | 14 | 7 | 48% |
+| Jackhammer Guy | 19 | 20 | 1 | 48% |
+| Tired Guy | 21 | 18 | 1 | 52% |
+| Camera Guy | 21 | 16 | 3 | 52% |
+| RC Car Guy | 21 | 19 | 0 | 52% |
+| Guitar Guy | 24 | 15 | 1 | 60% |
+| Bowling Guy | 25 | 15 | 0 | 62% |
+| Pirate Guy | 25 | 15 | 0 | 62% |
+| Woman Guy | 26 | 14 | 0 | 65% |
+| Magician Guy | 26 | 13 | 1 | 65% |
+| Drunk Guy | 27 | 12 | 1 | 68% |
+| Boxing Guy | 28 | 12 | 0 | 70% |
+| Time Traveler Guy | 29 | 9 | 2 | 72% |
+| Ghost Guy | 30 | 10 | 0 | 75% |
+| Blind Guy | 32 | 8 | 0 | 80% |
+| Knight Guy | 32 | 8 | 0 | 80% |
+| Blacksmith Guy | 36 | 4 | 0 | 90% |
+| The Guy in Charge | 38 | 2 | 0 | 95% |
+| Detective Guy | 40 | 0 | 0 | 100% |

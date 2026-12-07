@@ -1,0 +1,18 @@
+{
+ "format": "guy-fights-guy/1",
+ "id": 30,
+ "name": "Shotgun Guy",
+ "enum": "Shotgun",
+ "folder": "ShotgunGuy",
+ "files": {
+  "Sprites": [
+   "idle.png"
+  ],
+  "Effects": [
+   "muzzle.png"
+  ]
+ },
+ "audio": [
+  "shotgun.wav"
+ ]
+}
