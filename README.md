@@ -2,14 +2,14 @@
 
 Guy Fights is a fan game inspired by spenntf2's TikTok series. It is not affiliated with or endorsed by spenntf2.
 
-**Development has ended with 1.0.0. The code is open. Fork it and make your own version; issues and pull requests may not be answered**
+**Development has ended with 1.0.0. The code is open. Fork it and make your own version, issues and pull requests won't be answered**
 
-Downloads are on the [1.0.0 release](https://github.com/GuyFights/guy-fights/releases/tag/v1.0.0). Windows, Linux and macOS each have an installer and a portable version (nothing to install: unpack it and run it).
+Downloads are on the [1.0.0 release](https://github.com/GuyFights/guy-fights/releases/tag/v1.0.0). Windows, Linux and macOS each have an installer and a portable version.
 
 | Platform | Installer | Portable |
 |---|---|---|
-| Windows 10/11, 64-bit | `GuyFights-1.0.0-Windows-x64-Setup.exe` (no administrator rights needed; installs to `%LOCALAPPDATA%\Programs\Guy Fights`) | `GuyFights-1.0.0-Windows-x64.zip`: unzip it and run `GuyFights.exe` |
-| Linux x86_64 | `GuyFights-1.0.0-Linux-x86_64.deb` (Ubuntu, Debian and similar; installs to `/opt/guy-fights`, starts with `guy-fights`) | `GuyFights-1.0.0-Linux-x86_64.tar.gz`: unpack it and run `GuyFights.x86_64` |
+| Windows 10/11, 64-bit | `GuyFights-1.0.0-Windows-x64-Setup.exe` (no administrator rights needed. Installs to `%LOCALAPPDATA%\Programs\Guy Fights`) | `GuyFights-1.0.0-Windows-x64.zip`: unzip it and run `GuyFights.exe` |
+| Linux x86_64 | `GuyFights-1.0.0-Linux-x86_64.deb` (Ubuntu, Debian and similar. Installs to `/opt/guy-fights`, starts with `guy-fights`) | `GuyFights-1.0.0-Linux-x86_64.tar.gz`: unpack it and run `GuyFights.x86_64` |
 | macOS 11+, Apple silicon and Intel | `GuyFights-1.0.0-macOS.dmg`: drag Guy Fights to Applications | `GuyFights-1.0.0-macOS.zip` |
 | Android 7+ | `GuyFights-1.0.0-Android.apk`: open it on your phone and allow your browser to install apps when Android asks | |
 | iPhone and iPad | `GuyFights-1.0.0-iOS-unsigned.ipa`: unsigned, so install it with a sideloading tool such as AltStore or Sideloadly and your own Apple ID (which re-signs it every 7 days) | |
